@@ -1,3 +1,5 @@
+[[_TOC_]]
+
 # About the plugin
 
 JAXB2 Maven plugin generates Java classes from XML Schemas (as well as DTDs, WSDLs etc.) using the [JAXB RI](http://jaxb.java.net/) schema compiler (XJC).
