@@ -51,13 +51,14 @@ To compile the generated sources, set at `1.5` (or higher) version in `source` a
 			</configuration>
 		</plugin>
 	</plugins>
-</build>```
+</build>
+```
 
 See the [[sample purchase order project|Sample Purchase Order Project]] for example.
 
 The plugin has a large number of configuration options. Please see the [plugin documentation](TODO) or the [[cheat sheet|Configuration Cheat Sheet]] for a complete reference.
 
-h1. Specifying schemas and bindings to compile
+## Specifying schemas and bindings to compile ##
 
 * `schemaDirectory` - Specifies the schema directory, `src/main/resources` by default.
 * `schemaIncludes` - Specifies file patterns to include as schemas. By default all `*.xsd` files will be included.
@@ -91,7 +92,7 @@ Below is an example of a non-standard directory layout configuration:
 </configuration>
 ```
 
-h2. Resource entries
+### Resource entries ###
 
 Since the version `0.8.0` you can specify schema and binding resources via resource entries in configuration elements `schemas` and `bindings`:
 
@@ -159,7 +160,7 @@ h2. Compiling a schema from a Maven artifact
 </configuration>                                                                                        
 ```
 
-h1. Compiling DTDs
+## Compiling DTDs ##
 
 If you want to compile DTD, change the `schemaLanguage` to `DTD` and set the appropriate `schemaIncludes`:
 
@@ -174,7 +175,7 @@ If you want to compile DTD, change the `schemaLanguage` to `DTD` and set the app
 
 See the [[sample DTD project|Sample DTD Project]] for example.
 
-h1. Controlling the output
+## Controlling the output ##
 
 * `generateDirectory` - Target directory for the generated code, `target/generated-sources/xjc` by default.
 * `generatePackage` - The generated classes will all be placed under this Java package (XJC's `-p` option), unless otherwise specified in the schemas. If left unspecified, the package will be derived from the schemas only.
@@ -190,7 +191,7 @@ h1. Controlling the output
 * `encoding` - Encoding for the generated sources, defaults to `${project.build.sourceEncoding`}.
 * `locale` - Locale used during generation, for instance `en`, `de`, `fr` etc. This will for instance influence the language of the generated JavaDoc comments.
 
-h2. Adding target directory as Maven source directory
+### Adding target directory as Maven source directory ###
 
 By default, target directory (`target/generated-sources/xjc`) will be added as a compile source root. If your project also generates the episode file, it will be added as a project resource.
 
@@ -199,12 +200,12 @@ In some cases you may need to generate _test_ source instead of _main_ sources -
 * `addCompileSourceRoot` - If set to `true` (default), adds target directory as a compile source root of this Maven project.
 * `addTestCompileSourceRoot` - If set to true, adds target directory as a test compile source root of this Maven project. Default value is false.
 
-h1. Controlling the extension and validation modes
+## Controlling the extension and validation modes ##
 
 * `extension` - If `true`, the XJC binding compiler will run in the extension mode (XJC's `-extension` option). Otherwise, it will run in the strict conformance mode (this is the default). Please note that you must enable the extension mode if you use vendor extensions in your bindings.
 * `strict` - If `true` (default), XJC will perform strict validation of the input schema. If `strict` is set to `false` XJC will be run with `-nv`, this disables strict validation of schemas.
 
-h1. Controlling XML security
+## Controlling XML security ##
 
 >> Since 0.9.0.
 
@@ -212,12 +213,12 @@ h1. Controlling XML security
 * `accessExternalSchema` - Restrict access to the protocols specified for external reference set by the `schemaLocation` attribute, `import` and `include` element. Value: a list of protocols separated by comma. A protocol is the scheme portion of a URI, or in the case of the JAR protocol, `jar` plus the scheme portion separated by colon. The keyword `all` grants permission to all protocols. Default is `all`.
 * `accessExternalDTD` - Restricts access to external DTDs and external Entity References to the protocols specified. Value: a list of protocols separated by comma. A protocol is the scheme portion of a URI, or in the case of the JAR protocol, `jar` plus the scheme portion separated by colon. The keyword "all" grants permission to all protocols. Default is `all`.
 
-h1. Setting the debug options
+##. Setting the debug options ##
 
 * `debug` - If `true`, the XJC compiler is set to debug mode (XJC's `-debug` option).
 * `verbose` - If `true`, the plugin and the XJC compiler are both set to verbose mode (XJC's `-verbose` option). It is automatically set to `true` when Maven is run in debug mode (mvn's `-X` option).
 
-h1. Using a specific version of JAXB 2.x specification
+## Using a specific version of JAXB 2.x specification ##
 
 There are differences between JAXB 2.0, 2.1 and 2.2. By default, `maven-jaxb2-plugin` uses the latest available version of the latest available specification.
 
@@ -248,7 +249,7 @@ Alternatively you may also use `maven-jaxb20-plugin`, `maven-jaxb21-plugin` or `
 
 All these plugins have identical configuration options (except that `specVersion` is ignored in `maven-jaxb2x-plugin`s, it only makes sense in `maven-jaxb2-plugin`).
 
-h1. Using custom JAXB2 plugins
+## Using custom JAXB2 plugins ##
 
 * `plugins/plugin` - Configures artifacts of the custom JAXB2 plugins you want to use.
 * `args/arg` - A list of extra XJC's command-line arguments (items must include the dash `"-"`). Use this argument to enable the JAXB2 plugin you want to use.</dd>
@@ -272,7 +273,7 @@ Example:
 </configuration>
 See the [sample JAXB2 plugins project|sample JAXB2 plugins project] for example.
 
-h1. Using catalogs
+## Using catalogs ##
 
 Sometimes a schema may refer to another schema document without indicating where the schema file can be found:
 <xs:import namespace="http://www.w3.org/1999/xlink"/>
@@ -347,7 +348,7 @@ A few examples:
 
 See the [sample catalog project|sample catalog project] for example.
 
-h1. Separate schema compilation
+## Separate schema compilation ##
 
 If you're compiling large sets of schemas (like the [OGC Schemas|http://ogc.java.net]) you may probably want to compile the\\
  schemas separately. For instance, if you have two schemas `A` and `B` (where `B` imports `A`), you may\\
@@ -395,6 +396,8 @@ For example, consider that we've built the `A` schema as `com.acme.foo:a-schema:
 </project>
 
 Alternatively you can specify episode artifacts explicitly:
+
+```xml
 <project ...>
 	...
 	<dependencies>
@@ -428,6 +431,7 @@ Alternatively you can specify episode artifacts explicitly:
 	</build>
 	...
 </project>
+```
 
 In this case JAXB will not generate classes for the imported `A` schema. The `B.jar` artifact will only contain classes relevant to the `B` schema.
 
