@@ -1,5 +1,5 @@
 Welcome to the maven-jaxb2-plugin wiki!
 
-* [Quick start]
+* [Quick Start]
 * [User guide]
 * [Maven site]
