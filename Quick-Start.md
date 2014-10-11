@@ -1,8 +1,7 @@
-1. Put your schemas (`*.xsd`) and bindings (`*.xjb`) into the `src/main/resources` folder.
+* Put your schemas (`*.xsd`) and bindings (`*.xjb`) into the `src/main/resources` folder.
+* Add the plugin to your build
 
-2. Add the plugin to your build:
-
-````xml
+```xml
 <build>
 	<plugins>
 		<plugin>
@@ -18,11 +17,11 @@
 		</plugin>
 	</plugins>
 </build>
-````
+```
 
-3. Reconfigure the compiler plugin to use at least Java 1.5 source and target versions:
+* Reconfigure the compiler plugin to use at least Java 1.5 source and target versions
 
-````xml
+```xml
 <build>
 	<plugins>
 		...
@@ -37,6 +36,7 @@
 		</plugin>
 	</plugins>
 </build>
-````
+```
 
-See the [Sample projects] for more examples.
+* See the [[User Guide]] for full usage information
+* See the [[Sample projects]] for examples of projects
