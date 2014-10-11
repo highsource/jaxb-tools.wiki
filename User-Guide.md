@@ -1,7 +1,6 @@
-h1. About the plugin
+# About the plugin
 
-JAXB2 Maven plugin which allows you to generate code with [JAXB RI](http://jaxb.java.net/) in your Maven builds.
-The plugin participates in the `generate-code` phase and produces code of the schema-derived classes (plus maybe some other resources) out of the XML Schemas, DTDs and so on.
+JAXB2 Maven plugin generates Java classes from XML Schemas (as well as DTDs, WSDLs etc.) using the [JAXB RI](http://jaxb.java.net/) schema compiler (XJC).
 
 h1. Basic usage
 
@@ -425,10 +424,10 @@ To resolve, please change the following setting:
 
 Window > Preferences > Maven > Goals to run when updating project configuration: > {{process-test-resources}}
 
-h2. Solving "Plugin execution not covered by lifecycle configuration" problem in Eclipse/M2Eclipse
+## Solving "Plugin execution not covered by lifecycle configuration" problem in Eclipse/M2Eclipse
 
 There are following options:
 
 * Ugrade to M2Eclipse 1.1 and {{maven-jaxb2-plugin}} 0.8.1 or higher
 * Use one of the{{m2e}} connectors:
-** Window > Preferences > Maven > Discovery > Open Catalog > Find: jaxb2
+ * Window > Preferences > Maven > Discovery > Open Catalog > Find: jaxb2
