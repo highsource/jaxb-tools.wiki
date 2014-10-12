@@ -2,7 +2,7 @@
 
 ### Eclipse ###
 
-Since the version `0.8.1`, `maven-jaxb2-plugin` provides "native" integration for M2Eclipse. That is, the plugin provides _lifecycle mapping metadata_ and uses Plexus Build API to check if any relevant files were changes and to refresh the workspace after source code was generated. This should resolve the "plugin execution not covered by lifecycle configuration" problem.
+Since the version `0.8.1`, `maven-jaxb2-plugin` provides "native" integration for M2Eclipse. That is, the plugin provides lifecycle mapping metadata and uses Plexus Build API to check if any relevant files were changes and to refresh the workspace after source code was generated. This should resolve the "plugin execution not covered by lifecycle configuration" problem.
 
 This feature is supported in M2Eclipse since version `1.1`.
 
@@ -20,7 +20,7 @@ This is not a bug. By default, M2Eclipse only executes the lifecycle only up to 
 
 To resolve, please change the following setting:
 
-Window > Preferences > Maven > Goals to run when updating project configuration: > `process-test-resources`
+> Window > Preferences > Maven > Goals to run when updating project configuration: > `process-test-resources`
 
 ##### Solving "Plugin execution not covered by lifecycle configuration" problem in Eclipse/M2Eclipse #####
 
@@ -28,4 +28,4 @@ There are following options:
 
 * Ugrade to M2Eclipse `1.1` and `maven-jaxb2-plugin` version `0.8.1` or higher
 * Use one of the `m2e` connectors:
-  * Window > Preferences > Maven > Discovery > Open Catalog > Find: `jaxb2`
+  * > Window > Preferences > Maven > Discovery > Open Catalog > Find: `jaxb2`
