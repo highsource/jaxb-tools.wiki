@@ -2,7 +2,7 @@
 
 Also known as *Separate schema compilation*.
 
-If you're compiling large sets of schemas (like the [OGC Schemas|http://ogc.java.net]) you may probably want to compile the
+If you're compiling large sets of schemas (like the [OGC Schemas]|(http://ogc.java.net)) you may probably want to compile the
 schemas separately. For instance, if you have two schemas `A` and `B` (where `B` imports `A`), you may want to compile them
 into _two_ artifacts `A.jar` and `B.jar` such that:
 
@@ -95,7 +95,7 @@ Alternatively you can specify episode artifacts explicitly:
 
 In this case JAXB will not generate classes for the imported `A` schema. The `B.jar` artifact will only contain classes relevant to the schema `B`.
 
-See the [sample episode project|sample episode project] for example.
+See the [[sample episode project|sample episode project]] for example.
 
 Note that JAXB still needs to access BOTH `A` and `B` schemas during the compilation. And you probably don't want to manually copy or duplicate schemas.
 
@@ -106,7 +106,7 @@ A much better way is to [[use a catalog|Using Catalogs]] to resolve `schema-a.xs
 
 
 ```
-REWRITE_SYSTEM "http://www.acme.com/foo/a.xsd" "maven:com.acme.foo:a-schema!/"
+REWRITE_SYSTEM "http://www.acme.com/foo/a/" "maven:com.acme.foo:a-schema!/"
 ```
 
 ```xml
@@ -115,5 +115,42 @@ REWRITE_SYSTEM "http://www.acme.com/foo/a.xsd" "maven:com.acme.foo:a-schema!/"
 </configuration>
 ````
 
-A combination of episodes, [[catalogs|Using Catalogs]] and [[referencing resources in maven Artifacts|Referencing Resources in Maven Artifacts]] allows fully modular schema compilation.
+The import of `http://www.acme.com/foo/a/a.xsd` will be then resolved to the `a.xsd` resource inside the `a-schema.jar`.
+
+A combination of episodes, [[catalogs|Using Catalogs]] and [[referencing resources in Maven artifacts|Referencing Resources in Maven Artifacts]] allows fully modular schema compilation.
 Please see the [[Modular Schema Compilation]] guide.
+
+### Internals of an episode file ###
+
+It is quite helpful to understand the mechanics of the episode files.
+
+Episode is actually a JAR file which contains a `META-INF/sun-jaxb.episode` resource.
+This resource is nothing else but a bindings file, like those you'd use to customize
+package or property names. Below is an example of the `sun-jaxb.episode` for the [XLink 1.0](http://www.w3.org/1999/xlink.xsd) Schema:
+
+```xml
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<bindings version="2.1" xmlns="http://java.sun.com/xml/ns/jaxb">
+  <bindings scd="x-schema::tns" xmlns:tns="http://www.w3.org/1999/xlink">
+    <schemaBindings map="false">
+      <package name="org.hisrc.w3c.xlink.v_1_0"/>
+    </schemaBindings>
+    <bindings scd="~tns:arcType">
+      <class ref="org.hisrc.w3c.xlink.v_1_0.ArcType"/>
+    </bindings>
+    <bindings scd="~tns:resourceType">
+      <class ref="org.hisrc.w3c.xlink.v_1_0.ResourceType"/>
+    </bindings>
+    <!-- ... -->
+    <bindings scd="~tns:showType">
+      <typesafeEnumClass ref="org.hisrc.w3c.xlink.v_1_0.ShowType"/>
+    </bindings>
+  </bindings>
+</bindings>
+```
+
+Note the following:
+* The binding uses [SCD](https://jaxb.java.net/guide/Using_SCD_for_customizations.html) (schema component designator) notation instead of the usual XPath to address schema components.
+* `<bindings scd="x-schema::tns" xmlns:tns="http://www.w3.org/1999/xlink" .../>` addresses the schema with the target namespace `http://www.w3.org/1999/xlink`.
+* `schemaBindings/@map="false"` instructs XJC to suppress generation of classes for this schema.
+* `class/@ref` binds schema components to existing classes.
