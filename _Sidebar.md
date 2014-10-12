@@ -15,6 +15,8 @@
   * [[Miscellaneous]]
 * [[Maven Documentation]]
 * [[Configuration Cheat Sheet]]
+* [[Common Pitfalls and Problems]]
+* [[Best Practices]]
 * [[Sample Projects]]
   * [[Basic project|Sample Basic Project]]
   * [[DTD project|Sample DTD Project]]
