@@ -12,6 +12,7 @@
   * [[Configuring Extension, Validation and XML Security|Configuring Extension Validation and XML Security]]
   * [[IDE Integration]]
     * [[Eclipse Intergration|IDE Integration#eclipse]]
+  * [[Miscellaneous]]
 * [[Maven Documentation]]
 * [[Configuration Cheat Sheet]]
 * [[Sample Projects]]
@@ -23,3 +24,4 @@
   * [[Modular schema compilation project|Sample Modular Schema Compilation Project]]
 * [[Support]]
 * [[License|https://github.com/highsource/maven-jaxb2-plugin/blob/master/LICENSE]]
+* [[Distribution]]

@@ -158,5 +158,5 @@ It is highly recommended to make a local copy of the external schema and [[use a
 to rewrite the absolute URL (or a namespace) to the local copy.
 Otherwise your will depend on external resources during the build, which is definitely not a good idea.
 
-You also have to use `forceRegenerate=true` in this case since the plugin can't generally detect if external
+You also have to use `forceRegenerate' 'true` in this case, since the plugin can't generally detect if external
 resources were changed or not.

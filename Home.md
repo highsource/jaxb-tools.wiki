@@ -44,4 +44,9 @@ These pages document the `maven-jaxb2-plugin` (`org.jvnet.jaxb2.maven2:maven-jax
 * [Configure](http://maven.apache.org/plugins/maven-compiler-plugin/examples/set-compiler-source-and-target.html)
 your `maven-compiler-plugin` to use at least Java 1.5 `source` and `target` versions.
 
-See the [[basic project sample|Sample Basic Project]].
+Further resources:
+
+* See the sample of a [[basic project|Sample Basic Project]] for a simple project to start with
+* See the [[User Guide]] for full usage information
+* See the [[Configuration Cheat Sheet]] for a short reference of the configuration options
+* See the [[Sample Projects]] for pre-configured ready-to-build project examples to try out and experiment with

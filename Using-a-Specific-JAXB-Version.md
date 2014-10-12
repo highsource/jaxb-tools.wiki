@@ -30,4 +30,4 @@ Alternatively you may also use `maven-jaxb20-plugin`, `maven-jaxb21-plugin` or `
 </plugin>
 ```
 
-All these plugins have identical configuration options (except that `specVersion` is ignored in `maven-jaxb2*x*-plugin`s, it only makes sense in `maven-jaxb2-plugin`).
+All these plugins have identical configuration options (except that `specVersion` is ignored in `maven-jaxb2X-plugin`s, it only makes sense in `maven-jaxb2-plugin`).

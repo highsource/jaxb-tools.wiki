@@ -1,7 +1,7 @@
 The URI syntax for Maven artifact resources is as follows:
 
 ```
-maven:groupId:artifactId:type:classifier:version!/resource/path/in/jar/schema.xsd
+maven:groupId:artifactId:type:classifier:version!/my/schema.xsd
 ```
 
 * `groupId` is required.

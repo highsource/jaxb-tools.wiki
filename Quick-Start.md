@@ -38,6 +38,9 @@
 </build>
 ```
 
+Further resources:
+
+* See the sample of a [[basic project|Sample Basic Project]] for a simple project to start with
 * See the [[User Guide]] for full usage information
 * See the [[Configuration Cheat Sheet]] for a short reference of the configuration options
 * See the [[Sample Projects]] for pre-configured ready-to-build project examples

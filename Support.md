@@ -7,4 +7,4 @@ to get the right audience.
   * Please provide your full `mvn -e -X clean install` log for analysis
   * Please prepare a minimal reproducing project for us to test
 * Feature requests should be also [filed as issues](https://github.com/highsource/maven-jaxb2-plugin/issues)
-* [Contact us](https://github.com/highsource) if you need specific consulting
+* [Contact us](https://github.com/highsource) if you need consulting

@@ -27,5 +27,9 @@ To resolve, please change the following setting:
 There are following options:
 
 * Ugrade to M2Eclipse `1.1` and `maven-jaxb2-plugin` version `0.8.1` or higher
+
+Alternatively:
+
 * Use one of the `m2e` connectors:
-  * > Window > Preferences > Maven > Discovery > Open Catalog > Find: `jaxb2`
+
+> Window > Preferences > Maven > Discovery > Open Catalog > Find: `jaxb2`
