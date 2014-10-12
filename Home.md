@@ -7,7 +7,7 @@ These pages document the `maven-jaxb2-plugin` (`org.jvnet.jaxb2.maven2:maven-jax
 > If you are interested in the Codehaus JAXB2 Maven Plugin (`org.codehaus.mojo:jaxb2-maven-plugin`),
 > please follow [the following link](http://mojo.codehaus.org/jaxb2-maven-plugin/).
 
-* [[Quick Start|#quick-start]]
+* [Quick Start](#quick-start)
 * [[User Guide]]
 * [[Maven Documentation]]
 * [[Configuration Cheat Sheet]]
