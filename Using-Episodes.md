@@ -2,7 +2,7 @@
 
 Also known as *Separate schema compilation*.
 
-If you're compiling large sets of schemas (like the [OGC Schemas]|(http://ogc.java.net)) you may probably want to compile the
+If you're compiling large sets of schemas (like the [OGC Schemas](http://ogc.java.net)) you may probably want to compile the
 schemas separately. For instance, if you have two schemas `A` and `B` (where `B` imports `A`), you may want to compile them
 into _two_ artifacts `A.jar` and `B.jar` such that:
 
@@ -10,7 +10,7 @@ into _two_ artifacts `A.jar` and `B.jar` such that:
 * Classes relevant to `B` (and _only_ those classes) reside in the `B.jar` artifact.
 * The `A.jar` artifact is the dependency of the `B.jar` artifact.
 
-This task is called the _separate_ or _episodic_ compilation. Kohsuke described it in [his blog|http://weblogs.java.net/blog/kohsuke/archive/2006/09/separate_compil.html].
+This task is called the _separate_ or _episodic_ compilation. Kohsuke described it in [his blog](http://weblogs.java.net/blog/kohsuke/archive/2006/09/separate_compil.html).
 
 JAXB2 Maven Plugin supports episodic compilation via the following configuration parameters:
 
@@ -22,7 +22,7 @@ JAXB2 Maven Plugin supports episodic compilation via the following configuration
   * `version` - Version of the episode artifact. May be omitted. The plugin will then try to find the version using the `dependencyManagement` and `dependencies` of the project.
   * `type` - Type of the episode artifact, optional. Defaults to `jar`.
   * `classifier` - Classifier of the episode artifact, optional. Defaults to none.
-* `useDependenciesAsEpisodes` - Use all of the compile-scope project dependencies as episode artifacts. It is assumed that episode artifacts contain an appropriate `META-INF/sun-jaxb.episode` resource. Default is false.
+* `useDependenciesAsEpisodes` - Use all of the compile-scope project dependencies as episode artifacts. It is assumed that episode artifacts contain an appropriate `META-INF/sun-jaxb.episode` resource. Default is `false`.
 
 For example, consider that we've built the `A` schema as `com.acme.foo:a-schema:jar:1.0` artifact and want to use it as an episode when we compile the `B` schema.
 Here's how we configure it:
@@ -54,6 +54,7 @@ Here's how we configure it:
 	</build>
 	...
 </project>
+```
 
 Alternatively you can specify episode artifacts explicitly:
 
@@ -112,6 +113,7 @@ REWRITE_SYSTEM "http://www.acme.com/foo/a/" "maven:com.acme.foo:a-schema!/"
 ```xml
 <configuration>
 	<catalog>src/main/resources/catalog.cat</catalog>
+	<!-- ... -->
 </configuration>
 ````
 
@@ -154,3 +156,26 @@ Note the following:
 * `<bindings scd="x-schema::tns" xmlns:tns="http://www.w3.org/1999/xlink" .../>` addresses the schema with the target namespace `http://www.w3.org/1999/xlink`.
 * `schemaBindings/@map="false"` instructs XJC to suppress generation of classes for this schema.
 * `class/@ref` binds schema components to existing classes.
+
+In some cases, XJC *still* generates classes in packages which are actually suppressed by episodes. This is probably a bug in XJC.
+You can use the `delete` task from the `maven-antrun-plugin` to remove these leftovers:
+
+```xml
+<plugin>
+	<artifactId>maven-antrun-plugin</artifactId>
+	<executions>
+		<execution>
+			<phase>process-sources</phase>
+			<configuration>
+				<tasks>
+					<delete dir="${basedir}/target/generated-sources/xjc/net/opengis/filter"/>
+					<delete dir="${basedir}/target/generated-sources/xjc/net/opengis/ows"/>
+				</tasks>
+			</configuration>
+			<goals>
+				<goal>run</goal>
+			</goals>
+		</execution>
+	</executions>
+</plugin>
+```
