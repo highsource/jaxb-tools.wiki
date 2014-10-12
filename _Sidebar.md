@@ -21,3 +21,4 @@
   * [[Project using catalog|Sample Project Using Catalog]]
   * [[Modular schema compilation project|Sample Modular Schema Compilation Project]]
 * [[Support]]
+* [[License|https://github.com/highsource/maven-jaxb2-plugin/blob/master/LICENSE]]
