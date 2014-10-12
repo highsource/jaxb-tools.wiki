@@ -1,4 +1,4 @@
-* [[Quick Start]]
+* [[Quick Start|Home#quick-start]]
 * [[User Guide]]
   * [[Basic Usage]]
   * [[Specifying What To Compile]]
