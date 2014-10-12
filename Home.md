@@ -28,12 +28,12 @@ These pages document the `maven-jaxb2-plugin` (`org.jvnet.jaxb2.maven2:maven-jax
 				<groupId>org.jvnet.jaxb2.maven2</groupId>
 				<artifactId>maven-jaxb2-plugin</artifactId>
 				<version><!-- Current version --></version>
-					<executions>
+				<executions>
 					<execution>
 						<goals>
 							<goal>generate</goal>
 						</goals>
-						</execution>
+					</execution>
 				</executions>
 			</plugin>
 			<!-- ... -->
