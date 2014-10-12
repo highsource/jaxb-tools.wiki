@@ -3,10 +3,10 @@ TBD
 ## Specifying schemas and bindings to compile ##
 
 * Specifying schemas
- * Basic usage, from directory:
-  * `schemaDirectory` - Specifies the schema directory, `src/main/resources` by default.
-  * `schemaIncludes/include` - Specifies file patterns to include as schemas. By default all `*.xsd` files will be included.
-  * `schemaExcludes/exclude` - Specifies file patterns of schemas to exclude. By default, nothing is excluded.
+  * Basic usage, from directory:
+    * `schemaDirectory` - Specifies the schema directory, `src/main/resources` by default.
+    * `schemaIncludes/include` - Specifies file patterns to include as schemas. By default all `*.xsd` files will be included.
+    * `schemaExcludes/exclude` - Specifies file patterns of schemas to exclude. By default, nothing is excluded.
  * Extended usage:
   * `schemas/schema`- Specifies schemas as filesets, URLs or Maven artifact resources.
    * `dependencyResource` - Specifies a schema from the Maven artifact.
