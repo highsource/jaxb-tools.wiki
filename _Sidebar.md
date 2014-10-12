@@ -11,7 +11,7 @@
   * [[Using a Specific JAXB Version]]
   * [[Configuring Extension, Validation and XML Security|Configuring Extension Validation and XML Security]]
   * [[IDE Integration]]
-    * [[Eclipse Intergration]]
+    * [[Eclipse Intergration|IDE Integration#eclipse]]
 * [[Maven Documentation]]
 * [[Configuration Cheat Sheet]]
 * [[Sample Projects]]
