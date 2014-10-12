@@ -1,13 +1,13 @@
 # JAXB2 Maven Plugin #
 
-Welcome to the `maven-jaxb2-plugin` wiki!
+Welcome to the `maven-jaxb2-plugin` wiki.
 
 These pages document the `maven-jaxb2-plugin` (`org.jvnet.jaxb2.maven2:maven-jaxb2-plugin`).
 
 > If you are interested in the Codehaus JAXB2 Maven Plugin (`org.codehaus.mojo:jaxb2-maven-plugin`),
-> please follow [the following link](http://mojo.codehaus.org/jaxb2-maven-plugin/).
+> please follow [this link](http://mojo.codehaus.org/jaxb2-maven-plugin/) to the corresponding website.
 
-* [[Quick Start|#Quick Start]]
+* [[Quick Start|#quick-start]]
 * [[User Guide]]
 * [[Maven Documentation]]
 * [[Configuration Cheat Sheet]]
@@ -18,27 +18,30 @@ These pages document the `maven-jaxb2-plugin` (`org.jvnet.jaxb2.maven2:maven-jax
 ## Quick start ##
 
 * Put your schemas (`*.xsd`) and bindings (`*.xjb`) into the `src/main/resources` folder.
-* Add the plugin to your build:
+* Add the plugin to your `pom.xml`:
 
 ```xml
-<build>
-	<plugins>
-		<plugin>
-			<groupId>org.jvnet.jaxb2.maven2</groupId>
-			<artifactId>maven-jaxb2-plugin</artifactId>
-			<version>...</version>
-			<executions>
-				<execution>
-					<goals>
-						<goal>generate</goal>
-					</goals>
-				</execution>
-			</executions>
-		</plugin>
-		<!-- ... -->
-	</plugins>
-</build>
+<project ...>
+	<build>
+		<plugins>
+			<plugin>
+				<groupId>org.jvnet.jaxb2.maven2</groupId>
+				<artifactId>maven-jaxb2-plugin</artifactId>
+				<version><!-- Current version --></version>
+					<executions>
+					<execution>
+						<goals>
+							<goal>generate</goal>
+						</goals>
+						</execution>
+				</executions>
+			</plugin>
+			<!-- ... -->
+		</plugins>
+	</build>
+</project>
 ```
-* Configure your `maven-compiler-plugin` to use at least Java 1.5 source and target versions.
+* [Configure](http://maven.apache.org/plugins/maven-compiler-plugin/examples/set-compiler-source-and-target.html)
+your `maven-compiler-plugin` to use at least Java 1.5 `source` and `target` versions.
 
-See the [[basic project sample|Sample Basic Project].
+See the [[basic project sample|Sample Basic Project]].
