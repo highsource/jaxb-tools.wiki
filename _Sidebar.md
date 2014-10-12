@@ -2,6 +2,7 @@
 * [[User Guide]]
   * [[Basic Usage]]
   * [[Specifying What To Compile]]
+  * [[Referencing Resources in Maven Artifacts]]
   * [[Using Catalogs]]
   * [[Using Episodes]]
   * [[Modular Schema Compilation]]
