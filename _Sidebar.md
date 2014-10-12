@@ -8,7 +8,7 @@
   * [[Controlling the Output]]
   * [[Using JAXB Plugins]]
   * [[Using a Specific JAXB Version]]
-  * [[Configuring Extension, Validation and XML Security]]
+  * [[Configuring Extension, Validation and XML Security|Configuring Extension Validation and XML Security]]
   * [[IDE Integration]]
     * [[Eclipse Intergration]]
 * [[Maven Documentation]]
