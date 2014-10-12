@@ -1,9 +1,11 @@
-## Using custom JAXB2 plugins ##
+## Using JAXB plugins ##
 
 * `plugins/plugin` - Configures artifacts of the custom JAXB2 plugins you want to use.
 * `args/arg` - A list of extra XJC's command-line arguments (items must include the dash `"-"`). Use this argument to enable the JAXB2 plugin you want to use.</dd>
 
 Example:
+
+```xml
 <configuration>
 	<extension>true</extension>
 	<args>
@@ -20,5 +22,9 @@ Example:
 		</plugin>
 	</plugins>
 </configuration>
+```
 
-See the [sample JAXB plugins project|Sample Project Using JAXB plugins] for example.
+See the [[sample JAXB plugins project|Sample Project Using JAXB plugins]] for example.
+
+> YO DAWG I HERD U LIKE PLUGGINZ SO WE PUT PLUGGINZ IN YO PLUGGINZ
+> SO U CAN RUN PLUGGINZ WHEN YOU RUN PLUGGINZ
