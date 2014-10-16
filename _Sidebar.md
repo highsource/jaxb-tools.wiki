@@ -17,6 +17,7 @@
 * [[Configuration Cheat Sheet]]
 * [[Common Pitfalls and Problems]]
 * [[Best Practices]]
+* [[FAQ]]
 * [[Sample Projects]]
   * [[Basic project|Sample Basic Project]]
   * [[DTD project|Sample DTD Project]]
