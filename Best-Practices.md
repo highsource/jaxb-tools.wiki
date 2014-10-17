@@ -9,3 +9,5 @@ TBD
 
 * currently, SCD does not support "vendor extensions"
 * SCD is good but hard
+* nameXmlTransform
+* SCD for WSDL
