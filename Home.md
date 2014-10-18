@@ -1,11 +1,14 @@
 # JAXB2 Maven Plugin #
 
-Welcome to the `maven-jaxb2-plugin` wiki.
+Welcome to the `org.jvnet.jaxb2.maven2:maven-jaxb2-plugin`, the most advanced and feature-full Maven plugin for XML Schema compilation.
 
-These pages document the `maven-jaxb2-plugin` (`org.jvnet.jaxb2.maven2:maven-jaxb2-plugin`).
+This Maven plugin wraps and enhances the [JAXB](https://jaxb.java.net/) [Schema Compiler (XJC)](http://docs.oracle.com/javase/6/docs/technotes/tools/share/xjc.html) and allows
+compiling XML Schemas (as well as WSDL, DTDs, RELAX NG) into Java classes in Maven builds.
 
 > If you are interested in the Codehaus JAXB2 Maven Plugin (`org.codehaus.mojo:jaxb2-maven-plugin`),
 > please follow [this link](http://mojo.codehaus.org/jaxb2-maven-plugin/) to the corresponding website.
+
+## Documentation ##
 
 * [Quick Start](#quick-start)
 * [[User Guide]]
@@ -47,7 +50,7 @@ These pages document the `maven-jaxb2-plugin` (`org.jvnet.jaxb2.maven2:maven-jax
 * [Configure](http://maven.apache.org/plugins/maven-compiler-plugin/examples/set-compiler-source-and-target.html)
 your `maven-compiler-plugin` to use at least Java 1.5 `source` and `target` versions.
 
-Further resources:
+### Further resources ###
 
 * See the sample of a [[basic project|Sample Basic Project]] for a simple project to start with
 * See the [[User Guide]] for full usage information
