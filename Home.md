@@ -9,8 +9,11 @@ These pages document the `maven-jaxb2-plugin` (`org.jvnet.jaxb2.maven2:maven-jax
 
 * [Quick Start](#quick-start)
 * [[User Guide]]
-* [[Maven Documentation]]
+* [[Maven Documentation]] (TODO)
 * [[Configuration Cheat Sheet]]
+* [[Common Pitfalls and Problems]]
+* [[Best Practices]]
+* [[FAQ]]
 * [[Sample Projects]]
 * [[Support]]
 * [[License|https://github.com/highsource/maven-jaxb2-plugin/blob/master/LICENSE]]
@@ -50,3 +53,13 @@ Further resources:
 * See the [[User Guide]] for full usage information
 * See the [[Configuration Cheat Sheet]] for a short reference of the configuration options
 * See the [[Sample Projects]] for pre-configured ready-to-build project examples to try out and experiment with
+
+## Disclaimer ##
+
+This project is not developed, supported or in any other way affiliated with Apache. The `org.jvnet.jaxb2.maven2:maven-jaxb2-plugin` is not an Apache product (and does not pretend to be one), it is a completely independent development.
+
+This project is also *not* developed by or affiliated with Oracle or Sun. Even if it is featured on [https://jaxb.java.net/](https://jaxb.java.net/) pages, 
+
+**This plugin is in no way _official_ JAXB2 Maven plugin by Oracle.**
+
+This is a completely indepentent development. [I](https://github.com/highsource) am *not* an Oracle employee.
