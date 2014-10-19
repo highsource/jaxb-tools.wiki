@@ -13,12 +13,12 @@ compiling XML Schemas (as well as WSDL, DTDs, RELAX NG) into Java classes in Mav
 * [Quick Start](#quick-start)
 * [[User Guide]]
 * [[Maven Documentation]] (TODO)
-* [[Configuration Cheat Sheet]]
-* [[Common Pitfalls and Problems]]
-* [[Best Practices]]
-* [[FAQ]]
-* [[Sample Projects]]
-* [[Support]]
+* [[Configuration Cheat Sheet]] (TODO)
+* [[Common Pitfalls and Problems]] (TODO)
+* [[Best Practices]] (TODO)
+* [[FAQ]] (TODO)
+* [[Sample Projects]] (TODO)
+* [[Support]] (TODO)
 * [[License|https://github.com/highsource/maven-jaxb2-plugin/blob/master/LICENSE]]
 
 ## Quick start ##
