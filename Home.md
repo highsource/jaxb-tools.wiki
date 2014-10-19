@@ -28,12 +28,14 @@ compiling XML Schemas (as well as WSDL, DTDs, RELAX NG) into Java classes in Mav
 
 ```xml
 <project ...>
+	...
 	<build>
 		<plugins>
+			...
 			<plugin>
 				<groupId>org.jvnet.jaxb2.maven2</groupId>
 				<artifactId>maven-jaxb2-plugin</artifactId>
-				<version><!-- Current version --></version>
+				<version>0.11.0</version>
 				<executions>
 					<execution>
 						<goals>
@@ -42,9 +44,10 @@ compiling XML Schemas (as well as WSDL, DTDs, RELAX NG) into Java classes in Mav
 					</execution>
 				</executions>
 			</plugin>
-			<!-- ... -->
+			...
 		</plugins>
 	</build>
+	...
 </project>
 ```
 * [Configure](http://maven.apache.org/plugins/maven-compiler-plugin/examples/set-compiler-source-and-target.html)
