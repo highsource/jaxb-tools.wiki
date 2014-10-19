@@ -1,1 +1,0 @@
-[[Home]] | [[Guide|User Guide]] Maven Site [[Configuration|Configuration Cheat Sheet]]
