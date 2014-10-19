@@ -1,0 +1,1 @@
+Work in progress, please see [the following issue](https://github.com/highsource/maven-jaxb2-plugin/issues/11).
