@@ -27,7 +27,6 @@ In (very) old environments you may also need to set the `maven-compiler-plugin` 
 	<plugins>
 		...
 		<plugin>
-			<inherited>true</inherited>
 			<groupId>org.apache.maven.plugins</groupId>
 			<artifactId>maven-compiler-plugin</artifactId>
 			<configuration>
