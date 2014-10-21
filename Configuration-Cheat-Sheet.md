@@ -162,4 +162,15 @@ Work in progress
 <debug>false</debug>
 <!-- Set automatically by mvn -X -->
 <verbose>true</verbose>
+<disableDefaultExcludes>false</disableDefaultExcludes>
+<addCompileSourceRoot>true</addCompileSourceRoot>
+<addTestCompileSourceRoot>false</addTestCompileSourceRoot>
+<contentForWildcard>false</contentForWildcard>
+<produces>
+	<pattern>**/*.*</pattern>
+</produces>
+<otherDepends>
+	<pattern>**/*.*</pattern>
+</otherDepends>
+<scanDependenciesForBindings>false</scanDependenciesForBindings>
 ````
