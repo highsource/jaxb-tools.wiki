@@ -13,7 +13,7 @@ Another case is when the provided schema location is an absolute URL but you wou
         schemaLocation="http://www.w3.org/1999/xlink.xsd"/>
 ```
 
-Both cases are resolved using the catalog mechanism. See [this document|http://jaxb.java.net/guide/Fixing_broken_references_in_schema.html] for more information.
+Both cases are resolved using the catalog mechanism. See [[this document|http://jaxb.java.net/guide/Fixing_broken_references_in_schema.html]] for more information.
 
 JAXB2 Maven Plugin allows you to provide a catalog file using the `catalog` or `catalogs` configuration parameters.
 
