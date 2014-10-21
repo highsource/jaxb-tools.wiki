@@ -2,13 +2,16 @@ Work in progress
 
 ````xml
 <schemaDirectory>src/main/resources</schemaDirectory>
+
 <schemaIncludes>
 	<include>*.xsd</include>
 </schemaIncludes>
+
 <!-- By default, nothing is excluded. -->
 <schemaExcludes>
 	<include>*.xs</include>
 </schemaExcludes>
+
 <schemas>
 	<schema>
 		<!-- Specifies a schema from the Maven artifact. -->
@@ -51,9 +54,11 @@ Work in progress
 
 <!-- Default to the schemaDirectory -->
 <bindingDirectory>src/main/resources</bindingDirectory>
+
 <bindingIncludes>
 	<include>**/*.xjb</include>
 </bindingIncludes>
+
 <!-- By default, nothing is excluded. -->
 <bindingExcludes>
 	<include>**/*.xj</include>
@@ -108,8 +113,11 @@ Work in progress
 </catalogs>
 
 <episode>true</episode>
+
 <episodeFile>${project.build.directory}/generated-sources/xjc/META-INF/sun-jaxb.episode</episodeFile>
+
 <useDependenciesAsEpisodes>false</useDependenciesAsEpisodes>
+
 <episodes>
 	<episode>
 		<groupId>org.jvnet.jaxb2.maven2</groupId>
@@ -138,39 +146,65 @@ Work in progress
 </plugins>
 
 <generateDirectory>${project.build.directory}/generated-sources/xjc</generateDirectory>
+
 <!-- Default is unspecified -->
 <generatePackage>com.acme.foo</generatePackage>
+
 <writeCode>true</writeCode>
+
 <readOnly>false</readOnly>
+
 <packageLevelAnnotations>false</packageLevelAnnotations>
+
 <noFileHeader>false</noFileHeader>
+
 <enableIntrospection>false</enableIntrospection>
+
 <removeOldOutput>false</removeOldOutput>
+
 <cleanPackageDirectories>true</cleanPackageDirectories>
+
 <forceRegenerate>false</forceRegenerate>
+
 <markGenerated>false</markGenerated>
+
 <encoding>${project.build.sourceEncoding}</encoding>
+
 <!-- Default value is unspecified. -->
 <locale>en</locale>
+
 <specVersion>2.2</specVersion>
+
 <!-- Default is false. -->
 <extension>true</extension>
 <strict>true</strict>
+
 <disableXmlSecurity>true</disableXmlSecurity>
+
 <accessExternalSchema>all</accessExternalSchema>
+
 <accessExternalDTD>all</accessExternalDTD>
+
 <debug>false</debug>
+
 <!-- Set automatically by mvn -X -->
 <verbose>true</verbose>
+
 <disableDefaultExcludes>false</disableDefaultExcludes>
+
 <addCompileSourceRoot>true</addCompileSourceRoot>
+
 <addTestCompileSourceRoot>false</addTestCompileSourceRoot>
+
 <contentForWildcard>false</contentForWildcard>
+
 <produces>
 	<pattern>**/*.*</pattern>
 </produces>
+
 <otherDepends>
 	<pattern>**/*.*</pattern>
 </otherDepends>
+
 <scanDependenciesForBindings>false</scanDependenciesForBindings>
 ````
