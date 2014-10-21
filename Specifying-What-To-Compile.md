@@ -24,7 +24,6 @@ TBD
   * Specifying schema language:
     * `schemaLanguage` - Type of input schema language. One of: `DTD`, `XMLSCHEMA`, `RELAXNG`, `RELAXNG_COMPACT`, `WSDL`, `AUTODETECT`. If unspecified, it is assumed `AUTODETECT`.
 * Specifying bindings
-  * `bindings` - Specifies bindings as filesets, URLs or Maven artifact resources.
   * Basic usage, from directory:
     * `bindingDirectory` - Specifies the binding directory, default to the `schemaDirectory`.
     * `bindingIncludes/include` - Specifies file patterns to include as bindings. By default all `*.xjb` files will be included.
