@@ -9,7 +9,8 @@ Sometimes a schema may refer to another schema document without indicating where
 Another case is when the provided schema location is an absolute URL but you would like to use a local copy of this schema (which is highly recommended).
 
 ```xml
-<import namespace="http://www.w3.org/1999/xlink" schemaLocation="http://www.w3.org/1999/xlink.xsd"/>
+<import namespace="http://www.w3.org/1999/xlink"
+        schemaLocation="http://www.w3.org/1999/xlink.xsd"/>
 ```
 
 Both cases are resolved using the catalog mechanism. See [this document|http://jaxb.java.net/guide/Fixing_broken_references_in_schema.html] for more information.
