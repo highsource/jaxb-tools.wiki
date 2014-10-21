@@ -20,7 +20,7 @@ Simply add the plugin with the `generate` execution goal to the build:
 </build>
 ```
 
-To compile the generated sources, set at `1.5` (or higher) version in `source` and `target` of the `maven-compiler-plugin`:
+In (very) old environments you may also need to set the `maven-compiler-plugin` to [use at least `1.5` version for `source` and `target`](http://maven.apache.org/plugins/maven-compiler-plugin/examples/set-compiler-source-and-target.html):
 
 ```xml
 <build>
@@ -39,6 +39,6 @@ To compile the generated sources, set at `1.5` (or higher) version in `source` a
 </build>
 ```
 
-See the [[sample purchase order project|Sample Purchase Order Project]] for example.
+See the [[sample purchase order project|Sample Basic Project]] for example.
 
-The plugin has a large number of configuration options. Please see the [[plugin documentation]] or the [[cheat sheet|Configuration Cheat Sheet]] for a complete reference.
+The plugin has a large number of configuration options. Please see the [[plugin documentation|Maven Documentation]] or the [[cheat sheet|Configuration Cheat Sheet]] for a complete reference.
