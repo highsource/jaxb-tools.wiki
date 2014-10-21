@@ -20,7 +20,7 @@ TBD
     * `fileset` - Specifies a fileset to compile.
       * `directory` - Base directory of the fileset. Optional, defaults to `schemaDirectory` (see above).
       * `includes/include` - File patterns to include. Optional, defaults to `schemaIncludes` (see above).
-      * `excludes/exclude` - File patterns to exclude. Optional, defaults to `schemaIncludes` (see above).
+      * `excludes/exclude` - File patterns to exclude. Optional, defaults to `schemaExcludes` (see above).
   * Specifying schema language:
     * `schemaLanguage` - Type of input schema language. One of: `DTD`, `XMLSCHEMA`, `RELAXNG`, `RELAXNG_COMPACT`, `WSDL`, `AUTODETECT`. If unspecified, it is assumed `AUTODETECT`.
 * Specifying bindings
@@ -41,7 +41,7 @@ TBD
     * `fileset` - Specifies a fileset of bindings to use.
       * `directory` - Base directory of the fileset. Optional, defaults to `bindingDirectory` (see above).
       * `includes/include` - File patterns to include. Optional, defaults to `bindingIncludes` (see above).
-      * `excludes/exclude` - File patterns to exclude. Optional, defaults to `bindingIncludes` (see above).
+      * `excludes/exclude` - File patterns to exclude. Optional, defaults to `bindingExcludes` (see above).
 
 Below is an example of a non-standard directory layout configuration:
 
