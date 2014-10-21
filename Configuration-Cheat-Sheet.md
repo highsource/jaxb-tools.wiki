@@ -12,11 +12,11 @@ Work in progress
 	<schemaDirectory>src/main/resources</schemaDirectory>
 	<!-- Specifies file patterns to include as schemas. By default all *.xsd files will be included. -->
 	<schemaIncludes>
-		<include>**/*.xsd</include>
+		<include>*.xsd</include>
 	</schemaIncludes>
 	<!-- Specifies file patterns of schemas to exclude. By default, nothing is excluded. -->
 	<schemaExcludes>
-		<include>**/*.xs</include>
+		<include>*.xs</include>
 	</schemaExcludes>
 
 	<!-- ### Extended usage ### -->
@@ -88,27 +88,12 @@ Work in progress
 	<bindings>
 		<binding>
 			<!-- Specifies a binding from the Maven artifact. -->
-			<dependencyResource>
-				<!-- Group id of the artifact, required. -->
-				<groupId>org.jvnet.jaxb2.maven2</groupId>
-				<!-- Artifact id of the artifact, required. -->
-				<artifactId>maven-jaxb2-plugin-tests-po</artifactId>
-				<!--  Version of the artifact. May be omitted.
-				The plugin will then try to find the version using
-				the dependencyManagement and dependencies of the project. -->
-				<version>${project.version}</version>
-				<!-- Path of the resource within the artifact. -->
-				<resource>bindings.xjb</resource>
-			</dependencyResource>
+			<dependencyResource>...</dependencyResource>
 		</binding>
 		<binding>
 			<!-- Specifies an URL of the binding to use. -->
-			<url>http://schemas.opengis.net/wms/1.3.0/binding.xjb</url>
+			<url>...</url>
 		</binding>
-		<schema>
-			<!-- Specifies a binding in the Maven artifact. -->
-			<url>maven:org.jvnet.jaxb2.maven2:maven-jaxb2-plugin-tests-po:${project.version}!/bindings.xjb</url>
-		</schema>
 		<binding>
 			<!-- Specifies a fileset of bindings to use. -->
 			<fileset>
@@ -131,31 +116,15 @@ Work in progress
 	<!-- Specify the catalog file to resolve external entity references. -->
 	<catalog>src/main/resources/catalog.cat</catalog>
 
-
 	<!-- Specifies catalogs as filesets, URLs or Maven artifact resources. -->
 	<catalogs>
 		<catalog>
 			<!-- Specifies a catalog from the Maven artifact. -->
-			<dependencyResource>
-				<!-- Group id of the artifact, required. -->
-				<groupId>org.jvnet.jaxb2.maven2</groupId>
-				<!-- Artifact id of the artifact, required. -->
-				<artifactId>maven-jaxb2-plugin-tests-po</artifactId>
-				<!--  Version of the artifact. May be omitted.
-				The plugin will then try to find the version using
-				the dependencyManagement and dependencies of the project. -->
-				<version>${project.version}</version>
-				<!-- Path of the resource within the artifact. -->
-				<resource>catalog.cat</resource>
-			</dependencyResource>
+			<dependencyResource>...</dependencyResource>
 		</catalog>
 		<catalog>
 			<!-- Specifies an URL of the catalog to use. -->
-			<url>http://schemas.opengis.net/catalog.cat</url>
-		</catalog>
-		<catalog>
-			<!-- Specifies a catalog in the Maven artifact. -->
-			<url>maven:org.jvnet.jaxb2.maven2:maven-jaxb2-plugin-tests-po:${project.version}!/catalog.cat</url>
+			<url>...</url>
 		</catalog>
 		<catalog>
 			<!-- Specifies a fileset of the catalogs to use. -->
@@ -185,6 +154,7 @@ Work in progress
 	<useDependenciesAsEpisodes>true</useDependenciesAsEpisodes>
 	<!-- Episodes -->
 	<episodes>
+		<!-- Specifies a Maven artifact to use as an episode -->
 		<episode>
 			<groupId>org.jvnet.jaxb2.maven2</groupId>
 			<artifactId>maven-jaxb2-plugin-tests-po</artifactId>
