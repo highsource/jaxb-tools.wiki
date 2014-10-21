@@ -22,14 +22,14 @@ JAXB2 Maven Plugin allows you to provide a catalog file using the `catalog` or `
       * `groupId` - Group id of the artifact, required.
       * `artifactId` - Artifact id of the artifact, required.
       * `version` - Version of the artifact. May be omitted. The plugin will then try to find the version using the `dependencyManagement` and `dependencies` of the project.
-      * `resource` - Path of the resource within the artifact, for instance `org/foo/bar/schema.xsd`. Required. Do not include a leading `/`.
+      * `resource` - Path of the resource within the artifact, for instance `catalog.cat`. Required. Do not include a leading `/`.
       * `type` - Type of the dependency, optional. Defaults to `jar`.
       * `classifier` - Classifier of the dependency, optional. Defaults to none.
-  * `url` - Specifies a schema URL to compile.
-  * `fileset` - Specifies a fileset to compile.
+  * `url` - Specifies the URL of the catalog to use.
+  * `fileset` - Specifies a fileset of catalogs to use.
     * `directory` - Base directory of the fileset. Optional, defaults to `schemaDirectory` (see above).
-    * `includes/include` - File patterns to include. Optional, defaults to `schemaIncludes` (see above).
-    * `excludes/exclude` - File patterns to exclude. Optional, defaults to `schemaIncludes` (see above).
+    * `includes/include` - File patterns to include. Optional, defaults to `*.cat` (see above).
+    * `excludes/exclude` - File patterns to exclude. Optional, by default nothing is excluded.
 
 ### Examples of configuration ###
 
