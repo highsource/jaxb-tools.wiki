@@ -2,7 +2,58 @@ TBD
 
 ## Specifying schemas and bindings to compile ##
 
-* Specifying schemas
+### Specifying schemas ###
+
+````xml
+<schemaDirectory>src/main/resources</schemaDirectory>
+<schemaIncludes>
+	<include>*.xsd</include>
+</schemaIncludes>
+<!-- By default, nothing is excluded. -->
+<schemaExcludes>
+	<include>*.xs</include>
+</schemaExcludes>
+
+<schemas>
+	<schema>
+		<!-- Specifies a schema from the Maven artifact. -->
+		<dependencyResource>
+			<groupId>org.jvnet.jaxb2.maven2</groupId>
+			<artifactId>maven-jaxb2-plugin-tests-po</artifactId>
+			<!--  Version of the artifact. May be omitted.
+			The plugin will then try to find the version using
+			the dependencyManagement and dependencies of the project. -->
+			<version>${project.version}</version>
+			<!-- Path of the resource within the artifact. -->
+			<resource>purchaseorder.xsd</resource>
+		</dependencyResource>
+	</schema>
+	<schema>
+		<url>http://schemas.opengis.net/wms/1.3.0/exceptions_1_3_0.xsd</url>
+	</schema>
+	<schema>
+		<!-- Specifies a schema in the Maven artifact. -->
+		<url>maven:org.jvnet.jaxb2.maven2:maven-jaxb2-plugin-tests-po!/po.xsd</url>
+	</schema>
+	<schema>
+		<fileset>
+			<!-- Defaults to schemaDirectory. -->
+			<directory>${basedir}/src/main/schemas</directory>
+                        <!-- Defaults to schemaIncludes. -->
+			<includes>
+				<include>*.xsd</include>
+			</includes>
+			<!-- Defaults to schemaIncludes -->
+			<excludes>
+				<exclude>*.xs</exclude>
+			</excludes>
+		</fileset>
+	</schema>
+</schemas>
+
+<!-- DTD, XMLSCHEMA, RELAXNG, RELAXNG_COMPACT, WSDL, AUTODETECT. -->
+<schemaLanguage>AUTODETECT</schemaLanguage>
+````
   * Basic usage, from directory:
     * `schemaDirectory` - Specifies the schema directory, `src/main/resources` by default.
     * `schemaIncludes/include` - Specifies file patterns to include as schemas. By default all `*.xsd` files will be included.
@@ -23,7 +74,45 @@ TBD
       * `excludes/exclude` - File patterns to exclude. Optional, defaults to `schemaExcludes` (see above).
   * Specifying schema language:
     * `schemaLanguage` - Type of input schema language. One of: `DTD`, `XMLSCHEMA`, `RELAXNG`, `RELAXNG_COMPACT`, `WSDL`, `AUTODETECT`. If unspecified, it is assumed `AUTODETECT`.
-* Specifying bindings
+
+### Specifying bindings ###
+
+````xml
+<!-- Default to the schemaDirectory -->
+<bindingDirectory>src/main/resources</bindingDirectory>
+<bindingIncludes>
+	<include>**/*.xjb</include>
+</bindingIncludes>
+<!-- By default, nothing is excluded. -->
+<bindingExcludes>
+	<include>**/*.xj</include>
+</bindingExcludes>
+
+<bindings>
+	<binding>
+		<dependencyResource>...</dependencyResource>
+	</binding>
+	<binding>
+		<url>...</url>
+	</binding>
+	<binding>
+		<fileset>
+			<!-- Defaults to bindingDirectory. -->
+			<directory>${basedir}/src/main/bindings</directory>
+                        <!-- Defaults to bindingIncludes. -->
+			<includes>
+				<include>*.xjb</include>
+			</includes>
+			<!--  Defaults to bindingExcludes. -->
+			<excludes>
+				<exclude>*.xj</exclude>
+			</excludes>
+		</fileset>
+	</binding>
+</bindings>
+
+<scanDependenciesForBindings>false</scanDependenciesForBindings>
+````
   * Basic usage, from directory:
     * `bindingDirectory` - Specifies the binding directory, default to the `schemaDirectory`.
     * `bindingIncludes/include` - Specifies file patterns to include as bindings. By default all `*.xjb` files will be included.
