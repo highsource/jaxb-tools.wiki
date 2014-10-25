@@ -17,6 +17,7 @@
 * [[Configuration Cheat Sheet]]
 * [[Common Pitfalls and Problems]]
 * [[Best Practices]]
+  * [[Compiling Large Schema Sets]]
 * [[FAQ]]
 * [[Sample Projects]]
   * [[Basic project|Sample Basic Project]]
