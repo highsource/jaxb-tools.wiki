@@ -1,3 +1,7 @@
+# Best Practices
+
+* [[Compiling large schema sets|Compiling Large Schema Sets]]
+
 Work in progress.
 
 
