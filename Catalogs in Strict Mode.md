@@ -1,4 +1,4 @@
-**TL;DR Do not use strict mode (`<strict>true</strict>`) with catalogs.**
+**TL;DR Always use non-strict mode (`<strict>false</strict>`) with catalogs.**
 
 XJC has a so-called `strict` mode which is enabled by default (but can be disabled by the `-nv` command-line option).
 
