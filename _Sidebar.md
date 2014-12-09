@@ -4,6 +4,7 @@
   * [[Specifying What To Compile]]
   * [[Referencing Resources in Maven Artifacts]]
   * [[Using Catalogs]]
+    * [[Catalogs in Strict Mode]]
   * [[Using Episodes]]
   * [[Modular Schema Compilation]]
   * [[Controlling the Output]]
