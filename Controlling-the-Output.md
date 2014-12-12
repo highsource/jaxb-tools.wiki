@@ -9,7 +9,7 @@
 * `enableIntrospection` - If `true`, enables correct generation of Boolean getters/setters to enable Bean Introspection apis. Since `0.9.0`.
 * `removeOldOutput` - If `true`, the `generateDirectory` will be deleted before the XJC binding compiler recompiles the source files. Default is `false`.
 * `cleanPackageDirectories` - If `true` (default), package directories will be cleaned before the XJC binding compiler generates the source files.
-* `forceRegenerate` - If `true`, no up-to-date check is performed and the XJC always re-generates the sources. Otherwise schemas will only be recompiled if anything has changed (this is the default behavior). Setting `forceRegenerate` to `true [[is not recommended|Do Not Use forceRegenerate]].
+* `forceRegenerate` - If `true`, no up-to-date check is performed and the XJC always re-generates the sources. Otherwise schemas will only be recompiled if anything has changed (this is the default behavior). Setting `forceRegenerate` to `true` [[is not recommended|Do Not Use forceRegenerate]].
 * `markGenerated` - If `true`, marks generated classes using a `@Generated` annotation - i.e. turns on XJC `-mark-generated` option. Default is `false`.
 * `encoding` - Encoding for the generated sources, defaults to `${project.build.sourceEncoding`}.
 * `locale` - Locale used during generation, for instance `en`, `de`, `fr` etc. This will, for instance, influence the language of the generated JavaDoc comments.
