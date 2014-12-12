@@ -19,6 +19,7 @@
 * [[Common Pitfalls and Problems]]
 * [[Best Practices]]
   * [[Compiling Large Schema Sets]]
+  * [[Do Not Use forceRegenerate]]
 * [[FAQ]]
 * [[Sample Projects]]
   * [[Basic project|Sample Basic Project]]
