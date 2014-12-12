@@ -8,6 +8,7 @@
   * [[Using Episodes]]
   * [[Modular Schema Compilation]]
   * [[Controlling the Output]]
+    * [[Up To Date Checks]]
   * [[Using JAXB Plugins]]
   * [[Using a Specific JAXB Version]]
   * [[Configuring Extension, Validation and XML Security|Configuring Extension Validation and XML Security]]
