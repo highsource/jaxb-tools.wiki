@@ -15,7 +15,6 @@
   * [[IDE Integration]]
     * [[Eclipse Intergration|IDE Integration#eclipse]]
   * [[Miscellaneous]]
-    * [[Logging with SLF4J]]
 * [[Maven Documentation]]
 * [[Configuration Cheat Sheet]]
 * [[Common Pitfalls and Problems]]
