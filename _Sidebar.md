@@ -21,6 +21,7 @@
 * [[Best Practices]]
   * [[Compiling Large Schema Sets]]
   * [[Do Not Use forceRegenerate]]
+  * [[Use Bindings Instead of generatePackage]]
 * [[FAQ]]
 * [[Sample Projects]]
   * [[Basic project|Sample Basic Project]]
