@@ -23,6 +23,7 @@
   * [[Do Not Use forceRegenerate]]
   * [[Use Bindings Instead of generatePackage]]
   * [[Use Separate Target Directories for Separate Executions]]
+  * [[Configure Target Packages in Binding Files]]
 * [[FAQ]]
 * [[Sample Projects]]
   * [[Basic project|Sample Basic Project]]
