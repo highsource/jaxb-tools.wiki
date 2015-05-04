@@ -1,6 +1,7 @@
 # Best Practices
 
 * [[Compiling large schema sets|Compiling Large Schema Sets]]
+* [[Do Not Use forceRegenerate]]
 
 Work in progress.
 
