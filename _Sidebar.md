@@ -22,6 +22,7 @@
   * [[Compiling Large Schema Sets]]
   * [[Do Not Use forceRegenerate]]
   * [[Use Bindings Instead of generatePackage]]
+  * [[Use Separate Target Directories for Separate Executions]]
 * [[FAQ]]
 * [[Sample Projects]]
   * [[Basic project|Sample Basic Project]]
