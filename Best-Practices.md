@@ -3,6 +3,7 @@
 * [[Compiling large schema sets|Compiling Large Schema Sets]]
 * [[Do Not Use forceRegenerate]]
 * [[Use Separate Target Directories for Separate Executions]]
+* [[Configure Target Packages in Binding Files]]
 
 Work in progress.
 
