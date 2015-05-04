@@ -51,4 +51,4 @@ Next, multiple executions are often used to generate different package per schem
 See the following issues for more information and discussion:
 
 * [Only the first execution bloc works](https://github.com/highsource/maven-jaxb2-plugin/issues/15)
-* [Plugin only generates the first listed execution when using multiple schemas configuration](https://java.net/jira/browse/MAVEN_JAXB2_PLUGIN-86) or [[MAVEN_JAXB2_PLUGIN-86]](https://github.com/highsource/maven-jaxb2-plugin/issues/8)
+* [Plugin only generates the first listed execution when using multiple schemas configuration](https://java.net/jira/browse/MAVEN_JAXB2_PLUGIN-86) or [MAVEN_JAXB2_PLUGIN-86](https://github.com/highsource/maven-jaxb2-plugin/issues/8)
