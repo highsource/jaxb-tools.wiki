@@ -125,6 +125,9 @@ Work in progress
 	</episode>
 </episodes>
 
+<!-- If set to true, passes Maven's active proxy settings to XJC. -->
+<useActiveProxyAsHttpproxy>true</useActiveProxyAsHttpproxy>
+
 <!-- Plugins -->
 <args>
 	<arg>-XtoString</arg>
