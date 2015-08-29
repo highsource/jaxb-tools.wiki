@@ -112,6 +112,8 @@ Work in progress
 
 <episode>true</episode>
 <episodeFile>${project.build.directory}/generated-sources/xjc/META-INF/sun-jaxb.episode</episodeFile>
+<!-- Automatically adds if-exists="true" to schema bindings in the generated episode -->
+<addIfExistsToEpisodeSchemaBindings>true</addIfExistsToEpisodeSchemaBindings>
 
 <useDependenciesAsEpisodes>false</useDependenciesAsEpisodes>
 <episodes>
