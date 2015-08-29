@@ -15,6 +15,7 @@
   * [[IDE Integration]]
     * [[Eclipse Intergration|IDE Integration#eclipse]]
   * [[Miscellaneous]]
+    * [[Configuring Proxies]]
 * [[Maven Documentation]]
 * [[Configuration Cheat Sheet]]
 * [[Common Pitfalls and Problems]]
