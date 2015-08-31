@@ -1,6 +1,6 @@
 # Use Separate Target Directories for Separate Executions
 
-You may want to configure several executions of the `maven-jaxb2-plugin` in you `pom.xml`:
+You may want to configure several executions of the `maven-jaxb2-plugin` in your `pom.xml`:
 
 ```xml
 <plugin>
