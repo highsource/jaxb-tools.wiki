@@ -11,7 +11,7 @@ TBD
 </schemaIncludes>
 <!-- By default, nothing is excluded. -->
 <schemaExcludes>
-	<include>*.xs</include>
+	<exclude>*.xs</exclude>
 </schemaExcludes>
 
 <schemas>
@@ -85,7 +85,7 @@ TBD
 </bindingIncludes>
 <!-- By default, nothing is excluded. -->
 <bindingExcludes>
-	<include>**/*.xj</include>
+	<exclude>**/*.xj</exclude>
 </bindingExcludes>
 
 <bindings>
