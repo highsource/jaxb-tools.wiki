@@ -55,11 +55,15 @@ However there's a [bug in JAXB/XJC][11] this does not work if you have `schemaLo
 
 This would work at the moment:
 
+```
 <xsd:import namespace="urn:a"/>
+```
 
 This won't work at the moment:
 
+```
 <xsd:import namespace="urn:a" schemaLocation="a.xsd"/>
+```
 
 I've sent Oracle a [pull request][12] which fixes that but it's not applied yet.
 
