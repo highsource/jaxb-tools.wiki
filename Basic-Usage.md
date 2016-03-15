@@ -10,6 +10,7 @@ Simply add the plugin with the `generate` execution goal to the build:
 			<artifactId>maven-jaxb2-plugin</artifactId>
 			<executions>
 				<execution>
+                                        <id>generate</id>
 					<goals>
 						<goal>generate</goal>
 					</goals>
