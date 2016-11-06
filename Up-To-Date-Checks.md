@@ -11,7 +11,7 @@ The up-to-date check algorithm is as follows:
   * The resolved URIs of the catalog files and resources.
   * The resolved URIs of the schema files and resources.
   * The resolved URIs of the binding files and resources.
-  * URIs of the additionally configured `otherDepends` files.
+  * URIs of the additionally configured `otherDepends`/`otherDependsIncludes`/`otherDependsExcludes` files.
 * Gather the URIs of the "target" resources:
   * Scan the `generateDirectory` for files which match the `produces` pattern, and collect their URIs.
 * Find out the latest timestamp of the "source" resources (timestamp of the resource update) and earliest timestamp of the "target" resources (timestamp of the generation).
@@ -24,7 +24,8 @@ The regeneration is controlled by the following configuration elements:
 
 * `forceRegenerate` - If `true`, no up-to-date check is performed and the XJC always re-generates the sources. Otherwise schemas will only be recompiled if anything has changed (this is the default behavior). Setting `forceRegenerate` to `true` [[is not recommended|Do Not Use forceRegenerate]].
 * Configured catalogs, schemas and bindings.
-* `otherDepends` - other files to check for updates.
+* `otherDepends` - other files to check for updates. Deprecated, use `otherDependsIncludes`/`otherDependsExcludes` instead.
+* `otherDependsIncludes`/`otherDependsExcludes` - patterns of other files to check for updates.
 * `produces` - patterns of of files produced by this plugin. Default value is `**/*.*, **/*.java, **/bgm.ser, **/jaxb.properties`.
 
 # Finding out last modification timestamps for URIs
@@ -45,4 +46,4 @@ So this up-to-date check also works with Maven artifact resources. If you use a 
 
 # Limitations
 
-This up-to-date-check only works for resources directly configured in the plugin condiguration. If your schema `a.xsd` import some other schema `b.xsd` and that schema is not configured in the plugin configuration, it will not be considered during the up-to-date check. You may use `otherDepends` to configure additional resources to check.
+This up-to-date-check only works for resources directly configured in the plugin condiguration. If your schema `a.xsd` import some other schema `b.xsd` and that schema is not configured in the plugin configuration, it will not be considered during the up-to-date check. You may use `otherDependsIncludes` and `otherDependsExcludes` to configure additional resources to check.

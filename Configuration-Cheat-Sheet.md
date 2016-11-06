@@ -1,6 +1,6 @@
 Work in progress
 
-````xml
+```xml
 <schemaDirectory>src/main/resources</schemaDirectory>
 <schemaIncludes>
 	<include>*.xsd</include>
@@ -189,7 +189,14 @@ Work in progress
 	<pattern>**/*.*</pattern>
 </produces>
 
-<otherDepends>
+<otherDependsIncludes>
 	<pattern>**/*.*</pattern>
+</otherDependsIncludes>
+<otherDependsExcludes>
+	<pattern>**/*.xs</pattern>
+</otherDependsExcludes>
+<!-- Deprecated, use otherDependsIncludes and otherDependsExcludes instead -->
+<otherDepends>
+	<file>src/main/resources/schema.xsd</file>
 </otherDepends>
-````
+```
