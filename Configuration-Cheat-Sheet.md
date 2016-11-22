@@ -57,7 +57,7 @@ Work in progress
 </bindingIncludes>
 <!-- By default, nothing is excluded. -->
 <bindingExcludes>
-	<include>**/*.xj</include>
+	<include>**/*.xjb</include>
 </bindingExcludes>
 
 <bindings>
