@@ -28,7 +28,7 @@ Alternatively you can use `schemalocation` and XPath binding:
 	xmlns:jaxb="http://java.sun.com/xml/ns/jaxb"
 	xmlns:xs="http://www.w3.org/2001/XMLSchema">
 
-	<jaxb:bindings schemaLocation="a.xsd" node="/xs:schema">
+	<jaxb:bindings schemaLocation="a.xsd" node="//xs:schema">
 		<jaxb:schemaBindings>
 			<jaxb:package name="org.ab.a"/>
 		</jaxb:schemaBindings>
