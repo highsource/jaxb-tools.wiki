@@ -6,7 +6,7 @@ TBD
 
 ````xml
 <plugin>
-...
+    ...
     <configuration>
         <schemaDirectory>src/main/resources</schemaDirectory>
         <schemaIncludes>
@@ -18,6 +18,8 @@ TBD
         </schemaExcludes>
     </configuration>
 </plugin>
+
+
 <schemas>
 	<schema>
 		<!-- Specifies a schema from the Maven artifact. -->
