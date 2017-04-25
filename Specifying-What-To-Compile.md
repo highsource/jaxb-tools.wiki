@@ -5,15 +5,19 @@ TBD
 ### Specifying schemas ###
 
 ````xml
-<schemaDirectory>src/main/resources</schemaDirectory>
-<schemaIncludes>
-	<include>*.xsd</include>
-</schemaIncludes>
-<!-- By default, nothing is excluded. -->
-<schemaExcludes>
-	<exclude>*.xs</exclude>
-</schemaExcludes>
-
+<plugin>
+...
+    <configuration>
+        <schemaDirectory>src/main/resources</schemaDirectory>
+        <schemaIncludes>
+	    <include>*.xsd</include>
+        </schemaIncludes>
+        <!-- By default, nothing is excluded. -->
+        <schemaExcludes>
+	    <exclude>*.xs</exclude>
+        </schemaExcludes>
+    </configuration>
+</plugin>
 <schemas>
 	<schema>
 		<!-- Specifies a schema from the Maven artifact. -->
