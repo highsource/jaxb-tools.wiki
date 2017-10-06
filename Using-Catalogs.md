@@ -125,7 +125,7 @@ Catalogs may also be defined in the XML form:
 </catalog>
 ```
 
-You can also [[reference resources inside Maven artifacts|Referencing Resources inside Maven Artifacts]. For example, consider the following catalog definition:
+You can also [[reference resources inside Maven artifacts|Referencing-Resources-in-Maven-Artifacts]]. For example, consider the following catalog definition:
 
 ```
 REWRITE_SYSTEM "http://schemas.opengis.net" "maven:org.jvnet.ogc:ogc-schemas:jar::!/ogc"
