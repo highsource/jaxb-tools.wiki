@@ -134,4 +134,4 @@ REWRITE_SYSTEM "http://schemas.opengis.net" "maven:org.jvnet.ogc:ogc-schemas:jar
 This will rewrite an URI `http://schemas.opengis.net/ows/2.0/owsAll.xsd` to `maven:org.jvnet.ogc:ogc-schemas:jar::!/ogc/ows/2.0/owsAll.xsd`.
 This will reference the `ogc/ows/2.0/owsAll.xsd` resource in `ogc-schemas` JAR artifact. So, no need to unpack or extract schemas.
 
-See the [[sample catalog project|Sample Catalog Project]] for example.
+See the [[sample catalog project|Sample-Project-Using-Catalog]] for example.
