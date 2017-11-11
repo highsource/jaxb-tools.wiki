@@ -26,9 +26,6 @@ Example:
 
 See the [[sample JAXB plugins project|Sample Project Using JAXB plugins]] for example.
 
-> YO DAWG I HERD U LIKE PLUGGINZ SO WE PUT PLUGGINZ IN YO PLUGGINZ
-> SO U CAN RUN PLUGGINZ WHEN YOU RUN PLUGGINZ
-
 ## Logging with SLF4J ##
 
 If your JAXB plugin is using the [SLF4J](http://www.slf4j.org/) logging facade, log messages will be handled by the SLF4J binding from the Maven installation.
