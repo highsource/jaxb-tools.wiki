@@ -18,5 +18,5 @@ and also provides fixes for a number of bugs and usability issues in XJC.
 * [[Using a Specific JAXB Version]]
 * [[Configuring Extension, Validation and XML Security|Configuring Extension Validation and XML Security]]
 * [[IDE Integration]]
-  * [[Eclipse Intergration|IDE Integration#eclipse]]
+  * [[Eclipse Integration|IDE Integration#eclipse]]
 * [[Miscellaneous]]
