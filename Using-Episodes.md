@@ -10,7 +10,7 @@ into _two_ artifacts `A.jar` and `B.jar` such that:
 * Classes relevant to `B` (and _only_ those classes) reside in the `B.jar` artifact.
 * The `A.jar` artifact is the dependency of the `B.jar` artifact.
 
-This task is called the _separate_ or _episodic_ compilation. Kohsuke described it in [his blog](http://weblogs.java.net/blog/kohsuke/archive/2006/09/separate_compil.html).
+This task is called the _separate_ or _episodic_ compilation. Kohsuke described it in [his blog](http://weblogs.java.net/blog/kohsuke/archive/2006/09/separate_compil.html)  \[[newlink](https://community.oracle.com/blogs/kohsuke/2006/09/05/separate-compilation-jaxb-ri-21)\].
 
 JAXB2 Maven Plugin supports episodic compilation via the following configuration parameters:
 
