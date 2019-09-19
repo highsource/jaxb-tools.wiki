@@ -121,6 +121,7 @@ Catalogs may also be defined in the XML form:
 	PUBLIC "-//OASIS//DTD Entity Resolution XML Catalog V1.0//EN" "http://www.oasis-open.org/committees/entity/release/1.0/catalog.dtd">
 <catalog xmlns="urn:oasis:names:tc:entity:xmlns:xml:catalog"
          prefer="public">
+	<public publicId="http://www.w3.org/1999/xlink" uri="w3c/1999/xlink.xsd"/>
 	<rewriteSystem systemIdStartString="http://www.w3.org/1999/xlink" rewritePrefix="w3c"/>
 </catalog>
 ```
