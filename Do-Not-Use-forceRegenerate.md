@@ -1,4 +1,4 @@
-**TL;DR Do not use `<forceRegenerate>true</forceRegenerate>` and switch to the `0.12.1` or later version of the plugin.**
+**Do not use `<forceRegenerate>true</forceRegenerate>` and switch to the `0.12.1` or later version of the plugin.**
 
 Historically, the plugin supports the `<forceRegenerate>true</forceRegenerate>` configuration setting.
 
