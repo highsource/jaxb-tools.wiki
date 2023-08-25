@@ -6,8 +6,8 @@ Simply add the plugin with the `generate` execution goal to the build:
 <build>
 	<plugins>
 		<plugin>
-			<groupId>org.jvnet.jaxb2.maven2</groupId>
-			<artifactId>maven-jaxb2-plugin</artifactId>
+			<groupId>org.jvnet.jaxb</groupId>
+			<artifactId>jaxb-maven-plugin</artifactId>
 			<executions>
 				<execution>
 					<id>generate</id>
@@ -21,7 +21,7 @@ Simply add the plugin with the `generate` execution goal to the build:
 </build>
 ```
 
-In (very) old environments you may also need to set the `maven-compiler-plugin` to [use at least `1.5` version for `source` and `target`](http://maven.apache.org/plugins/maven-compiler-plugin/examples/set-compiler-source-and-target.html):
+In (very) old environments you may also need to set the `maven-compiler-plugin` to [use at least `1.8` version for `source` and `target`](http://maven.apache.org/plugins/maven-compiler-plugin/examples/set-compiler-source-and-target.html):
 
 ```xml
 <build>
@@ -31,8 +31,8 @@ In (very) old environments you may also need to set the `maven-compiler-plugin` 
 			<groupId>org.apache.maven.plugins</groupId>
 			<artifactId>maven-compiler-plugin</artifactId>
 			<configuration>
-				<source>1.5</source>
-				<target>1.5</target>
+				<source>1.8</source>
+				<target>1.8</target>
 			</configuration>
 		</plugin>
 	</plugins>
