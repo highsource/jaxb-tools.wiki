@@ -1,6 +1,6 @@
-# JAXB2 Maven Plugin #
+# JAXB Maven Plugin #
 
-Welcome to the `org.jvnet.jaxb2.maven2:maven-jaxb2-plugin`, the most advanced and feature-full Maven plugin for XML Schema compilation.
+Welcome to the `org.jvnet.jaxb:jaxb-maven-plugin` (former `org.jvnet.jaxb2.maven2:maven-jaxb2-plugin`), the most advanced and feature-full Maven plugin for XML Schema compilation.
 
 This Maven plugin wraps and enhances the [JAXB](https://jaxb.java.net/) [Schema Compiler (XJC)](http://docs.oracle.com/javase/6/docs/technotes/tools/share/xjc.html) and allows
 compiling XML Schemas (as well as WSDL, DTDs, RELAX NG) into Java classes in Maven builds.
@@ -33,9 +33,9 @@ compiling XML Schemas (as well as WSDL, DTDs, RELAX NG) into Java classes in Mav
 		<plugins>
 			...
 			<plugin>
-				<groupId>org.jvnet.jaxb2.maven2</groupId>
-				<artifactId>maven-jaxb2-plugin</artifactId>
-				<version>0.14.0</version>
+				<groupId>org.jvnet.jaxb</groupId>
+				<artifactId>jaxb-maven-plugin</artifactId>
+				<version>2.0.4</version>
 				<executions>
 					<execution>
 						<goals>
@@ -51,7 +51,7 @@ compiling XML Schemas (as well as WSDL, DTDs, RELAX NG) into Java classes in Mav
 </project>
 ```
 * [Configure](http://maven.apache.org/plugins/maven-compiler-plugin/examples/set-compiler-source-and-target.html)
-your `maven-compiler-plugin` to use at least Java 1.5 `source` and `target` versions.
+your `maven-compiler-plugin` to use at least Java 8 `source` and `target` versions.
 
 ### Further resources ###
 
