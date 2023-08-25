@@ -16,9 +16,9 @@ Example:
 	</args>
 	<plugins>
 		<plugin>
-			<groupId>org.jvnet.jaxb2_commons</groupId>
+			<groupId>org.jvnet.jaxb</groupId>
 			<artifactId>jaxb2-basics</artifactId>
-			<version><!-- version --></version>
+			<version><!-- use same version as jaxb-maven-plugin --></version>
 		</plugin>
 	</plugins>
 </configuration>
