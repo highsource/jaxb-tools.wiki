@@ -21,6 +21,11 @@ JAXB2 Basics provides a package of plugins which can generate such utility code
 * [[EnumValue Plugin|JAXB2 EnumValue Plugin]]
 * [[JAXBIndex Plugin|JAXB2 JAXBIndex Plugin]]
 * [[FixJAXB1058 Plugin|JAXB2 FixJAXB1058 Plugin]]
+* [[Commons Lang Plugin|JAXB2 Commons Lang Plugin]] - generates the `toString()`, `hashCode()` and `equals()` methods using Apache commons-lang3.
+* [[Default Value Plugin|JAXB2 Default Value Plugin]] - modifies the JAXB code model to set default values to the schema default attribute.
+* [[Fluent API Plugin|JAXB2 Fluent API Plugin]] - support a fluent api in addition to the default (JavaBean) setter methods.
+* [[Namespace Prefix Plugin|JAXB2 Namespace Prefix Plugin]] - Namespace Prefix Plugin - adds `javax.xml.bind.annotation.XmlNs` annotations to `package-info.java` files
+* [[Value Constructor Plugin|JAXB2 Value Constructor Plugin]] - generates another constructor, taking an argument for each field in the class and initialises the field with the argument value.
 
 ## Custom strategues
 
