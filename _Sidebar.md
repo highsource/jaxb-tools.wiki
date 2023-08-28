@@ -1,5 +1,5 @@
 * [[JAXB Maven Plugin|JAXB-Maven-Plugin]]
-  * [[Quick Start|Home#quick-start]]
+  * [[Quick Start|JAXB-Maven-Plugin#quick-start]]
   * [[User Guide|User-Guide]]
     * [[Basic Usage]]
     * [[Specifying What To Compile]]
