@@ -45,6 +45,8 @@
     * [[JAXBIndex Plugin|JAXB2 JAXBIndex Plugin]]
     * [[FixJAXB1058 Plugin|JAXB2 FixJAXB1058 Plugin]]
 * [[Annox|Annox Home]]
+  * [[User Guide|Annox User Guide]]
+  * [[JAXB User Guide|Annox JAXB User Guide]]
 * [[JAXB Annotate Plugin|JAXB Annotate Home]]
 * [[FAQ]]
 * [[Sample Projects]]
