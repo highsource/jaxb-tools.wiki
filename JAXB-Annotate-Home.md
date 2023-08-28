@@ -221,7 +221,7 @@ Accordignly, we can't use package namespaces in external binding files. All the 
 
 In this case we had to use `annox:annotate` elements everywhere. The `annox:class` attribute is used to provide the class name of the annotation. In case of nested annotation definitions `annox:field` indicates the field of the annotation.
 
-You can use `annox:annotateClass`, `annox:annotateProperty`, `annox:annotateEnum`, `annox:annotateEnumConstant`, `annox:annotateElement` if you want your customization to be a bit more specific.
+You can use `annox:annotateClass`, `annox:annotateProperty`, `annox:annotateEnum`, `annox:annotateEnumConstant`, `annox:annotateElement`, `annox:annotate/@target="setter-parameter"` if you want your customization to be a bit more specific.
 
 If an annotation of the given class already exists, this annotation will be augmented. Thus, the following customizations:
 ```xml
