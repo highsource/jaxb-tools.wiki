@@ -6,7 +6,7 @@ Those annotations tells Jaxb to generate XML schema's instances with specific na
 
 # Activation
 
-The plugin is activated by the `-XXnamespace-prefix`
+The plugin is activated by the `-Xnamespace-prefix`
 
 # Example of binding XML file
 
