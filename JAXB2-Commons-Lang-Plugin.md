@@ -1,6 +1,6 @@
 # Commons Lang Plugin
 
-Automatically generates the `toString()`, `hashCode()` and `equals()` methods using Jakarta's `org.apache.commons:commons-lang3` [[library|https://commons.apache.org/proper/commons-lang/].
+Automatically generates the `toString()`, `hashCode()` and `equals()` methods using Jakarta's `org.apache.commons:commons-lang3` [[library|https://commons.apache.org/proper/commons-lang/]].
 
 # Activation
 
