@@ -105,6 +105,13 @@ Starting from v2 of jaxb-tools, the following breaking changes occurs :
 </tbody>
 </table>
 
+* New plugins in `jaxb2-basics` starting from v2.0.4 from [previous repository](https://github.com/javaee/jaxb2-commons) (in order to make them jakarta-compatible in v3)
+  * [Commons Lang Plugin](JAXB2-Commons-Lang-Plugin) - generates the `toString()`, `hashCode()` and `equals()` methods using Apache commons-lang3. Will come in remplacement of previous `org.jvnet.jaxb2_commons:jaxb2-commons-lang:2.4`
+  * [Default Value Plugin](JAXB2-Default-Value-Plugin) - modifies the JAXB code model to set default values to the schema default attribute. Will come in remplacement of previous `org.jvnet.jaxb2_commons:jaxb2-default-value:1.1`
+  * [Fluent API Plugin](JAXB2-Fluent-API-Plugin) - support a fluent api in addition to the default (JavaBean) setter methods. Will come in remplacement of previous `org.jvnet.jaxb2_commons:jaxb2-fluent-api:3.0`
+  * [Namespace Prefix Plugin](JAXB2-Namespace-Prefix-Plugin) - adds `javax.xml.bind.annotation.XmlNs` annotations to `package-info.java` files. Will come in remplacement of previous `org.jvnet.jaxb2_commons:jaxb2-namespace-prefix:1.1`
+  * [Value Constructor Plugin](JAXB2-Value-Constructor-Plugin) - generates another constructor, taking an argument for each field in the class and initialises the field with the argument value. Will come in remplacement of previous `org.jvnet.jaxb2_commons:jaxb2-value-constructor:3.0`
+
 <a id='v3'></a>
 # Migration from v2 to v3
 
