@@ -139,7 +139,7 @@ Starting from v3 of jaxb-tools, the following breaking changes occurs :
 <a id='v4'></a>
 # Migration from v3 to v4
 
-** Work in progress **
+**Work in progress**
 
 Starting from v4 of jaxb-tools, the following breaking changes occurs :
 * JakartaEE10 support : this version supports v4 of JAXB-API and Runtime
