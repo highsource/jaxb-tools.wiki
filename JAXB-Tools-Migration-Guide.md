@@ -6,7 +6,7 @@ This migration guide will help you migrate through major version of JAXB Tools
 * [Upgrading from v2 to v3](#v3)
 
 <a id='v2'></a>
-# Migration from previous version (0.x / 1.x) to v2 {#v2}
+# Migration from previous version (0.x / 1.x) to v2
 
 Starting from v2 of jaxb-tools, the following breaking changes occurs :
 * JDK8 Baseline : minimal support of jdk is JDK8; code is tested against JDK8 / JDK11 / JDK17
