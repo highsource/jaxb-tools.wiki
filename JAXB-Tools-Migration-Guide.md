@@ -4,6 +4,7 @@ This migration guide will help you migrate through major version of JAXB Tools
 
 * [Upgrading from 0.x, 1.x to jaxb-tools v2](#v2)
 * [Upgrading from v2 to v3](#v3)
+* [Upgrading from v3 to v4](#v4)
 
 <a id='v2'></a>
 # Migration from previous version (0.x / 1.x) to v2
