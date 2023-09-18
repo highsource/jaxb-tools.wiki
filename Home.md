@@ -13,4 +13,4 @@ If you're looking for a quick start on how to use the maven-plugin, it's [[here|
 
 ## Migration Guide
 
-If you're using JAXB Tools and want to know how to upgrade from one major version to another, you can follow this [[migration guide|JAXB-Tools-Migration-Guide]
+If you're using JAXB Tools and want to know how to upgrade from one major version to another, you can follow this [[migration guide|JAXB-Tools-Migration-Guide]]
