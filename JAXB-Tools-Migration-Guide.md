@@ -1,0 +1,144 @@
+# Migration Guide
+
+This migration guide will help you migrate through major version of JAXB Tools
+
+* [Upgrading from 0.x, 1.x to jaxb-tools v2](#v2)
+* [Upgrading from v2 to v3](#v3)
+
+<a id='v2'></a>
+# Migration from previous version (0.x / 1.x) to v2 {#v2}
+
+Starting from v2 of jaxb-tools, the following breaking changes occurs :
+* JDK8 Baseline : minimal support of jdk is JDK8; code is tested against JDK8 / JDK11 / JDK17
+* Drop of v2.0 / v2.1 / v2.2 plugins : older version of JAXB (prior to 2.3) are no longer supported
+* Artifact renaming / package changes : in order to provide a full set of tools, group and artifacts have been reorganized.
+
+<table>
+<thead><tr><td>Artifact</td><td>Older coordinates</td><td>New coordinated</td></tr></thead>
+<tbody>
+<tr><td>maven-plugin</td><td>
+
+```xml
+<groupId>org.jvnet.jaxb2.maven2</groupId>
+<artifactId>maven-jaxb2-plugin</artifactId>
+<version>0.15.x</version>
+```
+
+</td><td>
+
+```xml
+<groupId>org.jvnet.jaxb</groupId>
+<artifactId>jaxb-maven-plugin</artifactId>
+<version>2.0.9</version>
+```
+
+</td></tr>
+<tr><td>jaxb2-basics</td><td>
+
+```xml
+<groupId>org.jvnet.jaxb2_commons</groupId>
+<artifactId>jaxb2-basics</artifactId>
+<version>0.13.x</version>
+```
+
+</td><td>
+
+```xml
+<groupId>org.jvnet.jaxb</groupId>
+<artifactId>jaxb2-basics</artifactId>
+<version>2.0.9</version>
+```
+
+</td></tr>
+<tr><td>annox</td><td>
+
+```xml
+<groupId>org.jvnet.annox</groupId>
+<artifactId>annox</artifactId>
+<version>1.0.2</version>
+```
+
+</td><td>
+
+```xml
+<groupId>org.jvnet.jaxb</groupId>
+<artifactId>annox</artifactId>
+<version>2.0.9</version>
+```
+
+</td></tr>
+<tr><td>jaxb2-annotate</td><td>
+
+```xml
+<groupId>org.jvnet.jaxb2_commons</groupId>
+<artifactId>jaxb2-basics-annotate</artifactId>
+<version>1.1.0</version>
+```
+
+</td><td>
+
+```xml
+<groupId>org.jvnet.jaxb</groupId>
+<artifactId>jaxb-basics-annotate</artifactId>
+<version>2.0.9</version>
+```
+
+</td></tr>
+<tr><td>hyperjaxb3</td><td>
+
+```xml
+<groupId>org.jvnet.hyperjaxb3</groupId>
+<artifactId>hyperjaxb3-ejb-plugin</artifactId>
+<version>0.6.x</version>
+```
+
+</td><td>
+
+```xml
+<groupId>org.jvnet.jaxb</groupId>
+<artifactId>hyperjaxb3-ejb-plugin</artifactId>
+<version>2.0.9</version>
+```
+
+</td></tr>
+</tbody>
+</table>
+
+<a id='v3'></a>
+# Migration from v2 to v3
+
+**Work in progress**
+
+Starting from v3 of jaxb-tools, the following breaking changes occurs :
+* JakartaEE9 support : this version supports v3 of JAXB-API and Runtime (major change is `javax.*` to `jakarta.*` package change)
+* Artifact renaming / package changes : in order to drop references to JAXB2, and avoid classes collision, some artifacts and packages has been renamed.
+<table>
+<thead><tr><td>Artifact</td><td>Older coordinates</td><td>New coordinated</td></tr></thead>
+<tbody>
+<tr><td>jaxb2-basics</td><td>
+
+```xml
+<groupId>org.jvnet.jaxb</groupId>
+<artifactId>jaxb2-basics</artifactId>
+<version>2.0.9</version>
+```
+
+</td><td>
+
+```xml
+<groupId>org.jvnet.jaxb</groupId>
+<artifactId>jaxb-basics</artifactId>
+<version>3.0.0</version>
+```
+
+</td></tr>
+</tbody>
+</table>
+
+<a id='v4'></a>
+# Migration from v3 to v4
+
+** Work in progress **
+Starting from v4 of jaxb-tools, the following breaking changes occurs :
+* JakartaEE10 support : this version supports v4 of JAXB-API and Runtime
+* JDK11 baseline : since JakartaEE10 has JDK11 baseline, this version minimal support of jdk will be JDK11; code is tested against JDK11 / JDK17
