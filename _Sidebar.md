@@ -50,6 +50,7 @@
   * [[User Guide|Annox User Guide]]
   * [[JAXB User Guide|Annox JAXB User Guide]]
 * [[JAXB Annotate Plugin|JAXB Annotate Home]]
+* [[HyperJAXB3|HyperJAXB3 Home]]
 * [[Best Practices]]
   * [[Compiling Large Schema Sets]]
   * [[Do Not Use forceRegenerate]]
