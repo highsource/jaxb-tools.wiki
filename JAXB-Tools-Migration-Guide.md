@@ -158,7 +158,7 @@ Starting from v3 of jaxb-tools, the following breaking changes occurs :
 ```
 
 </td></tr>
-<tr><td>jaxb2-basics</td><td>
+<tr><td>jaxb2-basics-tools</td><td>
 
 ```xml
 <groupId>org.jvnet.jaxb</groupId>
