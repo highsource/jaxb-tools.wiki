@@ -119,7 +119,7 @@ Starting from v2 of jaxb-tools, the following breaking changes occurs :
 
 Starting from v3 of jaxb-tools, the following breaking changes occurs :
 * JakartaEE9 support : this version supports v3 of JAXB-API and Runtime (major change is `javax.*` to `jakarta.*` package change)
-* Artifact renaming / package changes : in order to drop references to JAXB2, and avoid classes collision, some artifacts and packages has been renamed.
+* Artifact renaming : in order to drop references to JAXB2, and avoid classes collision, some artifacts have been renamed.
 <table>
 <thead><tr><td>Artifact</td><td>Older coordinates</td><td>New coordinated</td></tr></thead>
 <tbody>
@@ -135,13 +135,51 @@ Starting from v3 of jaxb-tools, the following breaking changes occurs :
 
 ```xml
 <groupId>org.jvnet.jaxb</groupId>
-<artifactId>jaxb-basics</artifactId>
+<artifactId>jaxb-plugins</artifactId>
+<version>3.0.0</version>
+```
+
+</td></tr>
+
+<tr><td>jaxb2-basics-runtime</td><td>
+
+```xml
+<groupId>org.jvnet.jaxb</groupId>
+<artifactId>jaxb2-basics-runtime</artifactId>
+<version>2.0.9</version>
+```
+
+</td><td>
+
+```xml
+<groupId>org.jvnet.jaxb</groupId>
+<artifactId>jaxb-plugins-runtime</artifactId>
+<version>3.0.0</version>
+```
+
+</td></tr>
+<tr><td>jaxb2-basics</td><td>
+
+```xml
+<groupId>org.jvnet.jaxb</groupId>
+<artifactId>jaxb2-basics-tools</artifactId>
+<version>2.0.9</version>
+```
+
+</td><td>
+
+```xml
+<groupId>org.jvnet.jaxb</groupId>
+<artifactId>jaxb-plugins-tools</artifactId>
 <version>3.0.0</version>
 ```
 
 </td></tr>
 </tbody>
 </table>
+
+* Package changes : in order to drop references to JAXB2, and avoid classes collision, some packages have been renamed.
+  * `org.jvnet.jaxb2_commons` (and subpackages) has been renamed to `org.jvnet.jaxb`
 
 <a id='v4'></a>
 # Migration from v3 to v4
