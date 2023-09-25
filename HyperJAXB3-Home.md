@@ -2,7 +2,7 @@
 
 Hyperjaxb3 is an open source project which provides relational persistence for JAXB objects.
 
-# [Documentation](HyperJAXB3 Documentation)
+# [[Documentation|HyperJAXB3 Documentation]]
 
 -   [Tutorials](Tutorials)
     -   [Purchase order tutorial](Purchase_Order_Tutorial) - Creating a basic Hyperjaxb3 project
