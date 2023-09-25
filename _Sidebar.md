@@ -1,3 +1,5 @@
+* [[Home|Home]]
+* [[Migration guide|JAXB-Tools-Migration-Guide]]
 * [[JAXB Maven Plugin|JAXB-Maven-Plugin]]
   * [[Quick Start|JAXB-Maven-Plugin#quick-start]]
   * [[User Guide|User-Guide]]
