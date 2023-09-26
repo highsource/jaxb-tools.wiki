@@ -119,6 +119,7 @@ Starting from v2 of jaxb-tools, the following breaking changes occurs :
 
 Starting from v3 of jaxb-tools, the following breaking changes occurs :
 * JakartaEE9 support : this version supports v3 of JAXB-API and Runtime (major change is `javax.*` to `jakarta.*` package change)
+* Hyperjaxb3 : this version supports JPA3
 * Artifact renaming : in order to drop references to JAXB2, and avoid classes collision, some artifacts have been renamed.
 <table>
 <thead><tr><td>Artifact</td><td>Older coordinates</td><td>New coordinated</td></tr></thead>
