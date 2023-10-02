@@ -181,6 +181,13 @@ Starting from v3 of jaxb-tools, the following breaking changes occurs :
 
 * Package changes : in order to drop references to JAXB2, and avoid classes collision, some packages have been renamed.
   * `org.jvnet.jaxb2_commons` (and subpackages) has been renamed to `org.jvnet.jaxb`
+* Namespaces change : in order to drop references to JAXB2, and to adopt more modern namespace, some namespaces have been renamed.
+  * `http://jaxb2-commons.dev.java.net/basic/` and subnamespaces were renamed to `urn:jaxb.jvnet.org:plugin:`. Previous namespaces will still work but will be dropped in future release. You can use the following changes to adapt your code.
+    * `http://jaxb2-commons.dev.java.net/basic/equals` has been renamed to `urn:jaxb.jvnet.org:plugin:equals`
+    * `http://jaxb2-commons.dev.java.net/basic/inheritance` has been renamed to `urn:jaxb.jvnet.org:plugin:inheritance`
+  * `http://annox.dev.java.net` was renamed to `urn:jaxb.jvnet.org:annox` with partial backward support
+  * `http://hyperjaxb3.jvnet.org` was renamed to `urn:hyperjaxb3.jvnet.org` with **no** backward support
+  * `http://hyperjaxb3.jvnet.org/ejb/schemas/customizations` was renamed to `urn:hyperjaxb3.jvnet.org:ejb:schemas:customizations` with **no** backward support
 
 <a id='v4'></a>
 # Migration from v3 to v4
