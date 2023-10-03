@@ -176,6 +176,23 @@ Starting from v3 of jaxb-tools, the following breaking changes occurs :
 ```
 
 </td></tr>
+<tr><td>jaxb2-annotate</td><td>
+
+```xml
+<groupId>org.jvnet.jaxb</groupId>
+<artifactId>jaxb-basics-annotate</artifactId>
+<version>2.0.9</version>
+```
+
+</td><td>
+
+```xml
+<groupId>org.jvnet.jaxb</groupId>
+<artifactId>jaxb-plugin-annotate</artifactId>
+<version>3.0.0</version>
+```
+
+</td></tr>
 </tbody>
 </table>
 
