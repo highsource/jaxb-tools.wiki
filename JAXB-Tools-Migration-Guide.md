@@ -115,8 +115,6 @@ Starting from v2 of jaxb-tools, the following breaking changes occurs :
 <a id='v3'></a>
 # Migration from v2 to v3
 
-**Work in progress**
-
 Starting from v3 of jaxb-tools, the following breaking changes occurs :
 * JakartaEE9 support : this version supports v3 of JAXB-API and Runtime (major change is `javax.*` to `jakarta.*` package change)
 * Hyperjaxb3 : this version supports JPA3
