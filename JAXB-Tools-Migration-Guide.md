@@ -207,9 +207,7 @@ Starting from v3 of jaxb-tools, the following breaking changes occurs :
 <a id='v4'></a>
 # Migration from v3 to v4
 
-**Work in progress**
-
 Starting from v4 of jaxb-tools, the following breaking changes occurs :
 * JakartaEE10 support : this version supports v4 of JAXB-API and Runtime
 * Hyperjaxb3 : this version supports JPA3.1 (JakartaEE10)
-* JDK11 baseline : since JakartaEE10 has JDK11 baseline, this version minimal support of jdk will be JDK11; code is tested against JDK11 / JDK17
+* JDK11 baseline : since JakartaEE10 has JDK11 baseline, this version minimal support of jdk will be JDK11; code is tested against JDK11 / JDK17 / JDK21
