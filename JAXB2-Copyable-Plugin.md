@@ -57,6 +57,10 @@ Use the `-Xcopyable` argument to activate the plugin.
 
 # Configuration
 
-By default, generated code uses `org.jvnet.jaxb2_commons.lang.JAXBCopyStrategy` as copy strategy. You can specify class name of your custom strategy using the `-Xcopyable-copyStrategyClass` argument:
+By default, generated code uses :
+* `org.jvnet.jaxb2_commons.lang.JAXBCopyStrategy` as copy strategy for JAXB 2 (`javax` namespace).
+* `org.jvnet.jaxb.lang.JAXBCopyStrategy` as copy strategy for JAXB 3+ (`jakarta` namespace).
+
+You can specify class name of your custom strategy using the `-Xcopyable-copyStrategyClass` argument:
 
 > `-Xcopyable-copyStrategyClass=com.acme.foo.CustomCopyStrategy`
