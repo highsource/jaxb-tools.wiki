@@ -1,6 +1,8 @@
 # Namespace Prefix Plugin
 
-This plugin adds `javax.xml.bind.annotation.XmlNs` annotations to `package-info.java` files.
+This plugin adds :
+* `javax.xml.bind.annotation.XmlNs` annotations to `package-info.java` files for JAXB2.
+* `jakarta.xml.bind.annotation.XmlNs` annotations to `package-info.java` files for JAXB 3+.
 
 Those annotations tells Jaxb to generate XML schema's instances with specific namespaces prefixes, instead of the auto-generated (`ns1`, `ns2`, ...) prefixes. Definition of thoses prefixes is done in the `bindings.xml` file.
 
