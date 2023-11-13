@@ -52,6 +52,10 @@ Use the `-Xmergeable` argument to activate the plugin.
 
 # Configuration
 
-By default, generated code uses `org.jvnet.jaxb2_commons.lang.JAXBMergeStrategy` as merge strategy. You can specify class name of your custom strategy using the `-Xmergeable-mergeStrategyClass` argument :
+By default, generated code uses :
+* `org.jvnet.jaxb2_commons.lang.JAXBMergeStrategy` as merge strategy for JAXB 2 (`javax` namespace).
+* `org.jvnet.jaxb.lang.JAXBMergeStrategy` as merge strategy for JAXB 3+ (`jakarta` namespace).
+
+You can specify class name of your custom strategy using the `-Xmergeable-mergeStrategyClass` argument :
 
 > `-Xmergeable-mergeStrategyClass=com.acme.foo.CustomMergeStrategy`
