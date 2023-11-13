@@ -1,6 +1,6 @@
 Adds reflection-free strategy-based `toString(...)` methods to the schema-derived classes.
 
-Generated classes will implement the `org.jvnet.jaxb2_commons.lang.ToString2` interface which, in addition to `toString` declares `append` and `appendFields` methods. Below is an example:
+Generated classes will implement the `org.jvnet.jaxb2_commons.lang.ToString2` (for JAXB2) or `org.jvnet.jaxb.lang.ToString` (for JAXB3+) interface which, in addition to `toString` declares `append` and `appendFields` methods. Below is an example:
 
 ```java
 public class SequenceType implements ToString2 {
@@ -38,6 +38,6 @@ public class SequenceType implements ToString2 {
 ## Usage ##
 
 * Activate the plugin using the `-XtoString` switch.
-* *Optionally* provide custom strategy class using `-XtoString-toStringStrategyClass=com.acme.foo.MyToStringStrategy` (`org.jvnet.jaxb2_commons.lang.JAXBToStringStrategy` is used by default).
+* *Optionally* provide custom strategy class using `-XtoString-toStringStrategyClass=com.acme.foo.MyToStringStrategy` (`org.jvnet.jaxb2_commons.lang.JAXBToStringStrategy` is used by default for JAXB2, `org.jvnet.jaxb.lang.JAXBToStringStrategy` is used by default for JAXB3+).
 
 See [[Using JAXB2 Basics Plugins]].
