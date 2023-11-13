@@ -40,6 +40,10 @@ Use the `-XhashCode` argument to activate the plugin.
 
 # Configuration
 
-By default, generated code uses `org.jvnet.jaxb2_commons.lang.JAXBHashCodeStrategy` as hash code strategy. You can specify class name of your custom strategy using the `-XhashCode-hashCodeStrategyClass` argument:
+By default, generated code uses :
+* `org.jvnet.jaxb2_commons.lang.JAXBHashCodeStrategy` as hash code strategy for JAXB2 (`javax` namespace) version.
+* `org.jvnet.jaxb.lang.JAXBHashCodeStrategy` as hash code strategy for JAXB3+ (`jakarta` namespace) version.
+
+You can specify class name of your custom strategy using the `-XhashCode-hashCodeStrategyClass` argument:
 
 > `-XhashCode-hashCodeStrategyClass=com.acme.foo.CustomHashCodeStrategy`
