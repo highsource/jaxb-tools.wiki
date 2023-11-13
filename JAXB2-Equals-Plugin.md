@@ -49,7 +49,7 @@ public class PurchaseOrderType
 
 Generated methods allow you to specify a custom equality strategy (equals strategy).
 
-This plugin needs **JAXB2 Basics Runtime**.
+This plugin needs **JAXB2 Basics Runtime** dependency.
 
 # Activation
 
@@ -57,6 +57,10 @@ Use `-Xequals` argument to activate the plugin.
 
 # Configuration
 
-By default, generated code uses `org.jvnet.jaxb2_commons.lang.JAXBEqualsStrategy` as equals strategy. You can specify class name of your custom strategy using the `-Xequals-equalsStrategyClass` argument:
+By default, generated code uses :
+* `org.jvnet.jaxb2_commons.lang.JAXBEqualsStrategy` as equals strategy for JAXB2 version (`javax` namespace).
+* `org.jvnet.jaxb.lang.JAXBEqualsStrategy` as equals strategy for JAXB3+ version (`jakarta` namespace).
+
+You can specify class name of your custom strategy using the `-Xequals-equalsStrategyClass` argument:
 
 > `-Xequals-equalsStrategyClass=com.acme.foo.CustomEqualsStrategy`
