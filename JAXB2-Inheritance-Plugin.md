@@ -19,9 +19,15 @@ Activate the plugin using `-Xinheritance` switch.
       <arg>-Xinheritance</arg>
     </args>
     <plugins>
+      <!-- users of jaxb2 - use jaxb2-basics artifact -->
       <plugin>
         <groupId>org.jvnet.jaxb</groupId>
         <artifactId>jaxb2-basics</artifactId>
+      </plugin>
+      <!-- users of jaxb3 or jaxb4 - use jaxb-plugins artifact -->
+      <plugin>
+        <groupId>org.jvnet.jaxb</groupId>
+        <artifactId>jaxb-plugins</artifactId>
       </plugin>
     </plugins>
   </configuration>
