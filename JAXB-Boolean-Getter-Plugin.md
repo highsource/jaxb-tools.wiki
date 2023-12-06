@@ -1,4 +1,6 @@
-Changes getter methods for boolean from `isXXX` to `getXXX`.
+This XJC plugin changes getter methods for boolean from `isXXX` to `getXXX`.
+
+Added in 4.0.1 version of JAXB-Tools.
 
 ## Usage ##
 
