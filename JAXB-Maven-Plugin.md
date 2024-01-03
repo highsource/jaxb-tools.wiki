@@ -35,7 +35,7 @@ compiling XML Schemas (as well as WSDL, DTDs, RELAX NG) into Java classes in Mav
       <plugin>
         <groupId>org.jvnet.jaxb</groupId>
         <artifactId>jaxb-maven-plugin</artifactId>
-        <version>2.0.4</version>
+        <version>4.0.0</version>
         <executions>
           <execution>
             <goals>
