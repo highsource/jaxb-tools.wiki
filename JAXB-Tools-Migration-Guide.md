@@ -6,6 +6,9 @@ This migration guide will help you migrate through major version of JAXB Tools
 * [Upgrading from v2 to v3](#v3)
 * [Upgrading from v3 to v4](#v4)
 
+If you're coming from [phax/maven-jaxb2-plugin](https://github.com/phax/maven-jaxb2-plugin) :
+* you can follow the following [migration section](#phax) on how to get from `com.helger.maven:jaxbXX-maven-plugin` to our's.
+
 <a id='v2'></a>
 # Migration from previous version (0.x / 1.x) to v2
 
@@ -15,7 +18,7 @@ Starting from v2 of jaxb-tools, the following breaking changes occurs :
 * Artifact renaming / package changes : in order to provide a full set of tools, group and artifacts have been reorganized.
 
 <table>
-<thead><tr><td>Artifact</td><td>Older coordinates</td><td>New coordinated</td></tr></thead>
+<thead><tr><td>Artifact</td><td>Older coordinates</td><td>New coordinates</td></tr></thead>
 <tbody>
 <tr><td>maven-plugin</td><td>
 
@@ -120,7 +123,7 @@ Starting from v3 of jaxb-tools, the following breaking changes occurs :
 * Hyperjaxb3 : this version supports JPA3
 * Artifact renaming : in order to drop references to JAXB2, and avoid classes collision, some artifacts have been renamed.
 <table>
-<thead><tr><td>Artifact</td><td>Older coordinates</td><td>New coordinated</td></tr></thead>
+<thead><tr><td>Artifact</td><td>Older coordinates</td><td>New coordinates</td></tr></thead>
 <tbody>
 <tr><td>jaxb2-basics</td><td>
 
@@ -211,3 +214,83 @@ Starting from v4 of jaxb-tools, the following breaking changes occurs :
 * JakartaEE10 support : this version supports v4 of JAXB-API and Runtime
 * Hyperjaxb3 : this version supports JPA3.1 (JakartaEE10)
 * JDK11 baseline : since JakartaEE10 has JDK11 baseline, this version minimal support of jdk will be JDK11; code is tested against JDK11 / JDK17 / JDK21
+
+<a id='phax'></a>
+# Migration from `phax/maven-jaxb2-plugin`
+
+If you're reading this, it's that you consider moving from `phax/maven-jaxb2-plugin` to `highsource/jaxb-tools`.
+
+Here is the relation between phax's artifacts and ours :
+
+<table>
+<thead><tr><td>Artifact</td><td>Phax's coordinates</td><td>Our's coordinates</td></tr></thead>
+<tbody>
+<tr><td>V2.3 plugin</td><td>
+
+```xml
+<groupId>com.helger.maven</groupId>
+<artifactId>jaxb23-maven-plugin</artifactId>
+<version>0.16.1</version>
+```
+
+</td><td>
+
+```xml
+<groupId>org.jvnet.jaxb</groupId>
+<artifactId>jaxb-maven-plugin</artifactId>
+<version>2.0.9</version>
+```
+
+</td></tr>
+
+<tr><td>V3.0 plugin</td><td>
+
+```xml
+<groupId>com.helger.maven</groupId>
+<artifactId>jaxb30-maven-plugin</artifactId>
+<version>0.16.1</version>
+```
+
+</td><td>
+
+```xml
+<groupId>org.jvnet.jaxb</groupId>
+<artifactId>jaxb-maven-plugin</artifactId>
+<version>3.0.1</version>
+```
+
+</td></tr>
+<tr><td>V4.0 plugin</td><td>
+
+```xml
+<groupId>com.helger.maven</groupId>
+<artifactId>jaxb40-maven-plugin</artifactId>
+<version>0.16.1</version>
+```
+
+</td><td>
+
+```xml
+<groupId>org.jvnet.jaxb</groupId>
+<artifactId>jaxb-maven-plugin</artifactId>
+<version>4.0.0</version>
+```
+
+</td></tr>
+
+<tr><td>V2.2 plugin</td><td>
+
+```xml
+<groupId>com.helger.maven</groupId>
+<artifactId>jaxb22-maven-plugin</artifactId>
+<version>0.16.1</version>
+```
+
+</td><td>
+
+No version available here.  
+Support of JAXB 2.2 has been dropped in v2 (see README).
+
+</td></tr>
+</tbody>
+</table>
