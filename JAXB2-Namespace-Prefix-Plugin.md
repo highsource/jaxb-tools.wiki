@@ -30,3 +30,29 @@ The plugin is activated by the `-Xnamespace-prefix`
 
 </jxb:bindings>
 ```
+
+Starting from 4.0.1 version of the plugin (see [#457](https://github.com/highsource/jaxb-tools/issues/457)), you can also define extra binding prefix by providing the `namespaceURI` argument as parameter.  
+Defining `namespaceURI` as the `targetNamespace` will make the plugin run as attribute was undefined.
+
+
+# Example of binding XML file with extra namespace-prefix bindings
+
+```xml
+<?xml version="1.0"?>
+<jxb:bindings version="3.0"
+  xmlns:jxb="https://jakarta.ee/xml/ns/jaxb"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns:namespace="urn:jaxb.jvnet.org:plugin:namespace-prefix">
+
+  <jxb:bindings schemaLocation="unireg-common-1.xsd">
+    <jxb:schemaBindings>
+      <jxb:package name="ch.vd.unireg.xml.common.v1" />
+    </jxb:schemaBindings>
+    <jxb:bindings>
+      <namespace:prefix name="common-1" />
+      <namespace:prefix name="other" namespaceURI="anotherNamespaceURI" />
+    </jxb:bindings>
+  </jxb:bindings>
+
+</jxb:bindings>
+```
