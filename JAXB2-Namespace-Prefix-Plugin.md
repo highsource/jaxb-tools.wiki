@@ -31,6 +31,9 @@ The plugin is activated by the `-Xnamespace-prefix`
 </jxb:bindings>
 ```
 
+
+***
+
 Starting from 4.0.1 version of the plugin (see [#457](https://github.com/highsource/jaxb-tools/issues/457)), you can also define extra binding prefix by providing the `namespaceURI` argument as parameter.  
 Defining `namespaceURI` as the `targetNamespace` will make the plugin run as attribute was undefined.
 
@@ -55,4 +58,11 @@ Defining `namespaceURI` as the `targetNamespace` will make the plugin run as att
   </jxb:bindings>
 
 </jxb:bindings>
+```
+
+This will generate the following annotations on the `package-info.java` file, if `targetNamespaceOfCommon1` is the `targetNamespace` of the `unireg-common-1.xsd` XSD
+
+```java
+    @XmlNs(namespaceURI = "targetNamespaceOfCommon1", prefix = "common-1"),
+    @XmlNs(namespaceURI = "anotherNamespaceURI", prefix = "other")
 ```
