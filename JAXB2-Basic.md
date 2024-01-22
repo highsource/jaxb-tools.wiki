@@ -39,7 +39,7 @@ New plugins from *4.0.1* version :
 * [CamelCase Plugin](https://github.com/highsource/jaxb-tools/wiki/JAXB-CamelCase-Plugin) - changes the way class names are generated to always be in CamelCase..
 * [XML ElementWrapper Plugin](https://github.com/highsource/jaxb-tools/wiki/JAXB-XML-ElementWrapper-Plugin) - support `@XmlElementWrapper` collection generation (without the need of inner class).
 * [Parent Pointer Plugin](https://github.com/highsource/jaxb-tools/wiki/JAXB-Parent-Pointer-Plugin) - adds a field that points to the parent object
-* [Property Listener Injector Plugin](https://github.com/highsource/jaxb-tools/wiki/JAXB-Property-Listener-Injector-Plugin) - generates property change events on each setXXX if specified in the additional generated methods
+* [Property Listener Injector Plugin](https://github.com/highsource/jaxb-tools/wiki/JAXB-Property-Listener-Injector-Plugin) - generates property change events on each `setXXX` if specified in the additional generated methods
 
 ## Credits ##
 
