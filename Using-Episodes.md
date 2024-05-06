@@ -91,7 +91,7 @@ Alternatively you can specify episode artifacts explicitly :
 In this case JAXB will not generate classes for the imported A schema. The `B.jar` artifact will only contain classes relevant to the B schema.
 Note that JAXB still needs to access BOTH A and B schemas during the compilation. You may use catalogs to provide alternative locations of the imported schemas.
 
-See the [sample episode project][3] for example.
+See the [sample episode project](https://github.com/highsource/jaxb-tools/tree/master/maven-plugin/samples/episode) for example.
 
 
 Note that JAXB still needs to access BOTH `A` and `B` schemas during the compilation. And you probably don't want to manually copy or duplicate schemas.
