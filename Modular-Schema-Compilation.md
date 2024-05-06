@@ -1,4 +1,4 @@
-My [`jaxb-maven-plugin`][1] supports separate schema compilation :
+My [`jaxb-maven-plugin`][1] supports [separate schema compilation][2] :
 
 How to do this ?
 
@@ -80,7 +80,7 @@ SO disclaimer: I am the author of the `jaxb-maven-plugin`.
 Note for reviewers: it is NOT my intention here to push/advertise my plugin, I just want to provide a solution to the asked question. And it appears that my project offers the best/most elegant and full solution.
 
   [1]: https://github.com/highsource/jaxb-tools/wiki/User-Guide
-  [2]: http://confluence.highsource.org/display/MJIIP/User+Guide#UserGuide-Separateschemacompilation
+  [2]: https://github.com/highsource/jaxb-tools/wiki/Using-Episodes
   [3]: https://github.com/highsource/jaxb-tools/tree/master/maven-plugin/tests/MAVEN_JAXB2_PLUGIN-82
   [4]: https://github.com/highsource/jaxb-tools/tree/master/maven-plugin/tests/MAVEN_JAXB2_PLUGIN-82/a
   [5]: https://github.com/highsource/jaxb-tools/tree/master/maven-plugin/tests/MAVEN_JAXB2_PLUGIN-82/b
