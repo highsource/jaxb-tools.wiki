@@ -8,7 +8,7 @@ into _two_ artifacts `A.jar` and `B.jar` such that :
 * Classes relevant to `B` (and _only_ those classes) reside in the `B.jar` artifact.
 * The `A.jar` artifact is the dependency of the `B.jar` artifact.
 
-This task is called the _separate_ or _episodic_ compilation. Kohsuke described it in [his blog](http://weblogs.java.net/blog/kohsuke/archive/2006/09/separate_compil.html)  \[[newlink](https://community.oracle.com/blogs/kohsuke/2006/09/05/separate-compilation-jaxb-ri-21)\].
+This task is called the _separate_ or _episodic_ compilation. Kohsuke described it in [his blog](http://weblogs.java.net/blog/kohsuke/archive/2006/09/separate_compil.html)  \[[newlink](https://community.oracle.com/blogs/kohsuke/2006/09/05/separate-compilation-jaxb-ri-21)\] ([webarchive link](https://web.archive.org/web/20150530082528/http://weblogs.java.net/blog/kohsuke/archive/2006/09/separate_compil.html)).
 
 JAXB Maven plugin supports episodic compilation via the following configuration parameters :
 * `episode` - If `true`, the episode file (describing mapping of elements and types to classes for the compiled schema) will be generated.
