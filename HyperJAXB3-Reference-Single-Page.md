@@ -39,7 +39,7 @@ In order to achieve this goal, Hyperjaxb3 implements a plugin for [JAXB schema c
 * [[Applying workarounds for JAXB vs. JPA conflicts|HyperJAXB3 Applying workarounds for JAXB vs. JPA conflicts]]
 * [[Adding required properties|HyperJAXB3 Adding required properties]] (for instance, identifier or version properties)
 * [[Generating ORM metadata|HyperJAXB3 Generating ORM metadata]] in form of JPA annotations or XML mapping resources
-* [[Generate the persistence unit descriptor (`META-INF/persistence.xml`)|HyperJAXB3 Generating persistence unit descriptor]]
+* [[Generate the persistence unit descriptor (META-INF/persistence.xml)|HyperJAXB3 Generating persistence unit descriptor]]
 
 <p>The following sections of this reference describe how Hyperjaxb3 solves each of these tasks in particular.</p>
 
