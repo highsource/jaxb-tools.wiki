@@ -69,3 +69,9 @@ Hyperjaxb3 is an open source project which provides relational persistence for J
     * [[Purchase Order Tutorial|HyperJAXB3 Purchase Order Tutorial]]
     * [[Purchase Order Example|HyperJAXB3 Purchase Order Example]]
     * [[Purchase Order Schema|HyperJAXB3 Purchase Order Schema]]
+
+
+# External documentation
+
+* Hyperjaxb3 documentation in the [Glassfish Wiki](http://wiki.glassfish.java.net/Wiki.jsp?page=Hyperjaxb3).
+* Hyperjaxb2 DocBook documentation in [HTML](https://hyperjaxb2.dev.java.net/nonav/hyperjaxb2/reference/reference.html) or [PDF](https://hyperjaxb2.dev.java.net/hyperjaxb2/reference/reference.pdf).
