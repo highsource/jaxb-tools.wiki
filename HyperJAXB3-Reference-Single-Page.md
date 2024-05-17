@@ -35,13 +35,11 @@ In order to achieve this goal, Hyperjaxb3 implements a plugin for [JAXB schema c
 
 <p>More specifically, to turn schema-derived classes into JPA entities, Hyperjaxb3 solves the following tasks:</p>
 
-* [Generate the `equals(...)` and `hashCode()` methods](https://github.com/highsource/jaxb-tools/wiki/HyperJAXB3_Reference_-_single_page#generating-equals-and-hashcode-methods)
-* [Apply workarounds for JAXB/JPA incompatibilities](https://github.com/highsource/jaxb-tools/wiki/HyperJAXB3-Applying-workarounds-for-JAXB-vs.-JPA-conflicts)
-	<li><a href="/web/20150929032052/http://confluence.highsource.org/display/HJ3/Adding+required+properties">Add required properties (for instance, identifier or version properties)</a></li>
-	<li><a href="/web/20150929032052/http://confluence.highsource.org/display/HJ3/Generating+ORM+metadata">Generate the ORM metadata in form of JPA annotations or XML mapping resources</a></li>
-	<li><a href="/web/20150929032052/http://confluence.highsource.org/display/HJ3/Generating+persistence+unit+descriptor">Generate the persistence unit descriptor (<code>META-INF/persistence.xml</code>)</a></li>
-</ul>
-
+* [[Generate the `equals(...)` and `hashCode()` methods|HyperJAXB3 Generating equals and hashCode methods]]
+* [[Applying workarounds for JAXB vs. JPA conflicts|HyperJAXB3 Applying workarounds for JAXB vs. JPA conflicts]]
+* [[Adding required properties|HyperJAXB3 Adding required properties]] (for instance, identifier or version properties)
+* [[Generating ORM metadata|HyperJAXB3 Generating ORM metadata]] in form of JPA annotations or XML mapping resources
+* [[Generate the persistence unit descriptor (`META-INF/persistence.xml`)|HyperJAXB3 Generating persistence unit descriptor]]
 
 <p>The following sections of this reference describe how Hyperjaxb3 solves each of these tasks in particular.</p>
 
