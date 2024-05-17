@@ -1,4 +1,6 @@
-[Hibernate](https://hibernate.org/) is probably the most popular ORM package for Java. In the context of [[JPA|HyperJAXB3 JPA]], Hibernate provides the [Hibernate EntityManager package](https://hibernate.org/orm/).
+[Hibernate](https://hibernate.org/) is probably the most popular ORM package for Java.
+
+In the context of [[JPA|HyperJAXB3 JPA]], Hibernate provides the [Hibernate EntityManager package](https://hibernate.org/orm/).
 
 Hyperjaxb3 supports Hibernate. As the matter of fact, most of [[test projects|HyperJAXB3 Test Projects]] are tested with Hibernate.
 
