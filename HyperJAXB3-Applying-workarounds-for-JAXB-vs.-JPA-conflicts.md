@@ -1,6 +1,6 @@
 ## Applying workaround for JAXB vs. JPA conflicts
 
-As you might have read in the [JAXB vs. JPA](https://github.com/highsource/jaxb-tools/wiki/HyperJAXB3-%E2%80%90-JAXB-vs.-JPA) document, there is a number of incompatibilities between JAXB and JPA 1. This section explains how Hyperjaxb3 overcomes these incompatibilities.
+As you might have read in the [JAXB vs. JPA](https://github.com/highsource/jaxb-tools/wiki/HyperJAXB3-JAXB-vs.-JPA) document, there is a number of incompatibilities between JAXB and JPA 1. This section explains how Hyperjaxb3 overcomes these incompatibilities.
 
 <h3 id="ApplyingworkaroundsforJAXBvs.JPAconflicts-SimpletypesnotsupportedbyJPA">Simple types not supported by JPA</h3>
 
