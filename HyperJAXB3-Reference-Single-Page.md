@@ -35,7 +35,7 @@ In order to achieve this goal, Hyperjaxb3 implements a plugin for [JAXB schema c
 
 <p>More specifically, to turn schema-derived classes into JPA entities, Hyperjaxb3 solves the following tasks:</p>
 
-* [[Generate the `equals(...)` and `hashCode()` methods|HyperJAXB3 Generating equals and hashCode methods]]
+* [[Generate the equals(...) and hashCode() methods|HyperJAXB3 Generating equals and hashCode methods]]
 * [[Applying workarounds for JAXB vs. JPA conflicts|HyperJAXB3 Applying workarounds for JAXB vs. JPA conflicts]]
 * [[Adding required properties|HyperJAXB3 Adding required properties]] (for instance, identifier or version properties)
 * [[Generating ORM metadata|HyperJAXB3 Generating ORM metadata]] in form of JPA annotations or XML mapping resources
