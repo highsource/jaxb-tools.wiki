@@ -65,7 +65,7 @@ In order to achieve this goal, Hyperjaxb3 implements a plugin for [JAXB schema c
 
 > Customizations are purely optional. You can use them if you want to get certain specific result, but you don't have to if you don't need it. In this case Hyperjaxb3 will apply the default generation strategies.
 
-<p>Please refer to the <a href="/web/20150929032052/http://confluence.highsource.org/display/HJ3/Customization+Guide">customization guide</a> for documentation on customizations.</p>
+<p>Please refer to the [[customization guide|HyperJAXB3 Customization Guide]] for documentation on customizations.</p>
 
 <h2 id="Reference-singlepage-Extensions">Extensions</h2>
 
@@ -73,7 +73,7 @@ In order to achieve this goal, Hyperjaxb3 implements a plugin for [JAXB schema c
 
 <p>Hyperjaxb3 makes heavy use of the strategy pattern. In fact, Hyperjaxb3 is composed from a number of small strategies, each solving its own task. These strategies are configured in a Spring application context. If you want to extend Hyperjaxb3, you can write your own strategy implementations and configure them in the application context (possibly overriding default strategies).</p>
 
-<p>Please refer to the <a href="/web/20150929032052/http://confluence.highsource.org/display/HJ3/Extension+guide">extension guide</a> for more information.</p>
+<p>Please refer to the [[extension guide|HyperJAXB3 Extension guide]] for more information.</p>
 
 <h1 id="Reference-singlepage-Makingschema-derviedclassesreadyforJPA">Making schema-dervied classes ready for JPA</h1>
 
@@ -86,10 +86,11 @@ In order to achieve this goal, Hyperjaxb3 implements a plugin for [JAXB schema c
 <p>Hyperjaxb2 itself <em>does not</em> enforce serializable classes generation, you should use the <code>jaxb:serializable</code> global bindings customization element to make your model serializable:</p>
 
 **bindings.xjb**
+
 ```xml
 <jaxb:bindings version="1.0"
-    xmlns:jaxb="[http://java.sun.com/xml/ns/jaxb"](https://web.archive.org/web/20150929032052mp_/http://java.sun.com/xml/ns/jaxb)
-    xmlns:xsd="[http://www.w3.org/2001/XMLSchema"](https://web.archive.org/web/20150929032052mp_/http://www.w3.org/2001/XMLSchema)>
+    xmlns:jaxb="http://java.sun.com/xml/ns/jaxb"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema">
      
     <jaxb:bindings schemaLocation="schema.xsd" node="/xsd:schema">
         <jaxb:globalBindings localScoping="toplevel">
@@ -109,8 +110,8 @@ In order to achieve this goal, Hyperjaxb3 implements a plugin for [JAXB schema c
 ```xml
 <?xml version="1.0"?>
 <xs:schema
-    xmlns:xs="[http://www.w3.org/2001/XMLSchema"](https://web.archive.org/web/20150929032052mp_/http://www.w3.org/2001/XMLSchema)
-    xmlns:jaxb="[http://java.sun.com/xml/ns/jaxb"](https://web.archive.org/web/20150929032052mp_/http://java.sun.com/xml/ns/jaxb)>
+    xmlns:xs="http://www.w3.org/2001/XMLSchema"
+    xmlns:jaxb="http://java.sun.com/xml/ns/jaxb">
  
     <xs:annotation>
         <xs:appinfo>
@@ -126,13 +127,17 @@ In order to achieve this goal, Hyperjaxb3 implements a plugin for [JAXB schema c
 
 <h2 id="Reference-singlepage-Generatingequals(...)andhashCode()methods">Generating <code>equals(...)</code> and <code>hashCode()</code> methods</h2>
 
-<p>Although this is not directly required by the JPA specification, it is still recommended to have correct implementations of <code>equals(...)</code> and <code>hashCode()</code> methods in entity classes. JAXB uses the <code>equals</code> and <code>hashCode</code> plugins from <a href="/web/20150929032052/http://confluence.highsource.org/display/J2B/JAXB2+Basics+Plugins">JAXB2 Basics</a> plugin package to generate these methods.</p>
+## Generating `equals(...)` and `hashCode()` methods
 
-<p>These plugins generate <code>equals(...)</code> and <code>hashCode()</code> methods. With Hyperjaxb3 you can configure, which equals and hash code strategies will be used <a class="unresolved" href="#">TODO</a> (default implementations are <code>org.jvnet.jaxb2_commons.lang.JAXBEqualsStrategy</code> and <code>org.jvnet.jaxb2_commons.lang.JAXBHashCodeStrategy</code>). Alternatively you can turn <code>equals(...)</code> and <code>hashCode()</code> generation off <a class="unresolved" href="#">TODO</a>.</p>
+Although this is not directly required by the JPA specification, it is still recommended to have correct implementations of `equals(...)` and `hashCode()` methods in entity classes. JAXB uses the `equals` and `hashCode` plugins from [[JAXB2 Basics Plugins|JAXB2-Basic]] plugin package to generate these methods.
+
+These plugins generate `equals(...)` and `hashCode()` methods. With Hyperjaxb3 you can configure, which equals and hash code strategies will be used **TODO** (default implementations are `org.jvnet.jaxb2_commons.lang.JAXBEqualsStrategy` and `org.jvnet.jaxb2_commons.lang.JAXBHashCodeStrategy`).
+
+Alternatively you can turn `equals(...)` and `hashCode()` generation off **TODO**.
 
 <h2 id="Reference-singlepage-ApplyingworkaroundforJAXBvs.JPAconflicts">Applying workaround for JAXB vs. JPA conflicts</h2>
 
-<p>As you might have read in the <a href="/web/20150929032052/http://confluence.highsource.org/display/HJ3/JAXB+vs.+JPA">JAXB vs. JPA</a> document, there is a number of incompatibilities between JAXB and JPA 1. This section explains how Hyperjaxb3 overcomes these incompatibilities.</p>
+As you might have read in the [[JAXB vs. JPA|HyperJAXB3 JAXB vs. JPA]] document, there is a number of incompatibilities between JAXB and JPA 1. This section explains how Hyperjaxb3 overcomes these incompatibilities.
 
 <h3 id="Reference-singlepage-SimpletypesnotsupportedbyJPA">Simple types not supported by JPA</h3>
 
@@ -191,7 +196,7 @@ In order to achieve this goal, Hyperjaxb3 implements a plugin for [JAXB schema c
 </xjc>
 ```
 
-> Hyperjaxb3 can generate JPA 2 annotations as well as XML mapping files according to the JPA 2 according to the JPA 2 [orm_2_0.xsd](https://web.archive.org/web/20150929032052/http://java.sun.com/xml/ns/persistence/orm_2_0.xsd) XML schema. Use <result>mappingFiles</result> or -Xhyperjaxb3-jpa2-result=mappingFiles configuration items accordingly.
+> Hyperjaxb3 can generate JPA 2 annotations as well as XML mapping files according to the JPA 2 according to the JPA 2 [orm_2_0.xsd](http://java.sun.com/xml/ns/persistence/orm_2_0.xsd) XML schema. Use <result>mappingFiles</result> or -Xhyperjaxb3-jpa2-result=mappingFiles configuration items accordingly.
 
 <h3 id="Reference-singlepage-SupportedJPA2features">Supported JPA 2 features</h3>
 
@@ -526,8 +531,8 @@ public PrimaryPhoneType getPrimaryPhoneItem() { ... }
 
 ```xml
 <xsd:schema ...
-    xmlns:jaxb="[http://java.sun.com/xml/ns/jaxb"](https://web.archive.org/web/20150929032052mp_/http://java.sun.com/xml/ns/jaxb)
-    xmlns:hj="[http://hyperjaxb3.jvnet.org/ejb/schemas/customizations"](https://web.archive.org/web/20150929032052mp_/http://hyperjaxb3.jvnet.org/ejb/schemas/customizations)
+    xmlns:jaxb="http://java.sun.com/xml/ns/jaxb"
+    xmlns:hj="http://hyperjaxb3.jvnet.org/ejb/schemas/customizations"
  
     jaxb:extensionBindingPrefixes="hj">
  
@@ -1096,7 +1101,7 @@ public EmbeddableIdType getId() { ... }
 
 <h6 id="Reference-singlepage-Defaultmappingsforsimplesingleproperties">Default mappings for simple single properties</h6>
 
-<p>Default mappings for simple properties are defined on the per-type basis in <a href="https://web.archive.org/web/20150929032052/http://java.net/projects/hj3/sources/svn/show/trunk/ejb/plugin/src/main/resources/org/jvnet/hyperjaxb3/ejb/strategy/customizing/impl/DefaultCustomizations.xml" class="external-link" rel="nofollow">default customizations</a>. These mappings are developed based on the XML Schema type hierarchy:</p>
+Default mappings for simple properties are defined on the per-type basis in [default customizations](https://github.com/highsource/jaxb-tools/blob/master/hyperjaxb/ejb/plugin/src/main/resources/org/jvnet/hyperjaxb3/ejb/strategy/customizing/impl/DefaultCustomizations.xml). These mappings are developed based on the XML Schema type hierarchy :
 
 ![image](https://github.com/highsource/jaxb-tools/assets/61973605/d4273d82-efa5-4d18-80ef-b0ad123eadb1)
 
@@ -1407,10 +1412,9 @@ public EmbeddableIdType getId() { ... }
 ```xml
 <persistence
     version="1.0"
-    xsi:schemaLocation="[http://java.sun.com/xml/ns/persistence](https://web.archive.org/web/20150929032052mp_/http://java.sun.com/xml/ns/persistence)
-        [http://java.sun.com/xml/ns/persistence/persistence_1_0.xsd"](https://web.archive.org/web/20150929032052mp_/http://java.sun.com/xml/ns/persistence/persistence_1_0.xsd)
-    xmlns:xsi="[http://www.w3.org/2001/XMLSchema-instance"](https://web.archive.org/web/20150929032052mp_/http://www.w3.org/2001/XMLSchema-instance)
-    xmlns="[http://java.sun.com/xml/ns/persistence"](https://web.archive.org/web/20150929032052mp_/http://java.sun.com/xml/ns/persistence)>
+    xsi:schemaLocation="http://java.sun.com/xml/ns/persistence http://java.sun.com/xml/ns/persistence/persistence_1_0.xsd"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns="http://java.sun.com/xml/ns/persistence">
     <persistence-unit name="org.jvnet.hyperjaxb3.ejb.tests.po">
         <class>org.jvnet.hyperjaxb3.ejb.tests.po.Items</class>
         <class>org.jvnet.hyperjaxb3.ejb.tests.po.Items$Item</class>
@@ -1447,9 +1451,9 @@ public EmbeddableIdType getId() { ... }
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <persistence version="1.0"
-    xsi:schemaLocation="[http://java.sun.com/xml/ns/persistence](https://web.archive.org/web/20150929032052mp_/http://java.sun.com/xml/ns/persistence) [http://java.sun.com/xml/ns/persistence/persistence_1_0.xsd"](https://web.archive.org/web/20150929032052mp_/http://java.sun.com/xml/ns/persistence/persistence_1_0.xsd)
-    xmlns:xsi="[http://www.w3.org/2001/XMLSchema-instance"](https://web.archive.org/web/20150929032052mp_/http://www.w3.org/2001/XMLSchema-instance)
-    xmlns="[http://java.sun.com/xml/ns/persistence"](https://web.archive.org/web/20150929032052mp_/http://java.sun.com/xml/ns/persistence)>
+    xsi:schemaLocation="http://java.sun.com/xml/ns/persistence http://java.sun.com/xml/ns/persistence/persistence_1_0.xsd"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns="http://java.sun.com/xml/ns/persistence">
     <persistence-unit name="##generated" transaction-type="RESOURCE_LOCAL">
     <mapping-file>org/jvnet/hyperjaxb3/ejb/tests/po/orm.xml</mapping-file>
     </persistence-unit>
@@ -1462,8 +1466,12 @@ public EmbeddableIdType getId() { ... }
 
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<persistence version="1.0" xsi:schemaLocation="[http://java.sun.com/xml/ns/persistence](https://web.archive.org/web/20150929032052mp_/http://java.sun.com/xml/ns/persistence) [http://java.sun.com/xml/ns/persistence/persistence_1_0.xsd](https://web.archive.org/web/20150929032052mp_/http://java.sun.com/xml/ns/persistence/persistence_1_0.xsd)
-[http://java.sun.com/xml/ns/persistence/orm](https://web.archive.org/web/20150929032052mp_/http://java.sun.com/xml/ns/persistence/orm) [http://java.sun.com/xml/ns/persistence/orm_1_0.xsd"](https://web.archive.org/web/20150929032052mp_/http://java.sun.com/xml/ns/persistence/orm_1_0.xsd) xmlns:orm="[http://java.sun.com/xml/ns/persistence/orm"](https://web.archive.org/web/20150929032052mp_/http://java.sun.com/xml/ns/persistence/orm) xmlns:xsi="[http://www.w3.org/2001/XMLSchema-instance"](https://web.archive.org/web/20150929032052mp_/http://www.w3.org/2001/XMLSchema-instance) xmlns="[http://java.sun.com/xml/ns/persistence"](https://web.archive.org/web/20150929032052mp_/http://java.sun.com/xml/ns/persistence)>
+<persistence version="1.0"
+  xsi:schemaLocation="http://java.sun.com/xml/ns/persistence http://java.sun.com/xml/ns/persistence/persistence_1_0.xsd
+ http://java.sun.com/xml/ns/persistence/orm http://java.sun.com/xml/ns/persistence/orm_1_0.xsd"
+  xmlns:orm="http://java.sun.com/xml/ns/persistence/orm"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns="http://java.sun.com/xml/ns/persistence">
     <persistence-unit name="org.jvnet.hyperjaxb3.ejb.tests.po" transaction-type="RESOURCE_LOCAL">
         <mapping-file>org/jvnet/hyperjaxb3/ejb/tests/po/orm.xml</mapping-file>
         <class>org.jvnet.hyperjaxb3.ejb.tests.po.Items</class>
@@ -1547,9 +1555,9 @@ hibernate.dialect=org.hibernate.dialect.HSQLDialect
 
 <h2 id="Reference-singlepage-UsingHyperjaxb3withApacheCXF">Using Hyperjaxb3 with Apache CXF</h2>
 
-<blockquote><p><a href="https://web.archive.org/web/20150929032052/http://cxf.apache.org/" class="external-link" rel="nofollow">Apache CXF</a> is an open source services framework. CXF helps you build and develop services using frontend programming APIs, like JAX-WS and JAX-RS. These services can speak a variety of protocols such as SOAP, XML/HTTP, RESTful HTTP, or CORBA and work over a variety of transports such as HTTP, JMS or JBI.</p></blockquote>
+<blockquote><p><a href="https://cxf.apache.org/">Apache CXF</a> is an open source services framework. CXF helps you build and develop services using frontend programming APIs, like JAX-WS and JAX-RS. These services can speak a variety of protocols such as SOAP, XML/HTTP, RESTful HTTP, or CORBA and work over a variety of transports such as HTTP, JMS or JBI.</p></blockquote>
 
-<p>One of the features of Apache CXF is WSDL-to-Java code generation with the <a href="https://web.archive.org/web/20150929032052/http://cxf.apache.org/docs/maven-cxf-codegen-plugin-wsdl-to-java.html" class="external-link" rel="nofollow">cxf-codegen-plugin</a> for Maven. You can invoke Hyperjaxb3 from this plugin to turn some of the WSDL- or schema-derived classes JPA-conform.</p>
+<p>One of the features of Apache CXF is WSDL-to-Java code generation with the <a href="https://cxf.apache.org/docs/maven-cxf-codegen-plugin-wsdl-to-java.html" class="external-link" rel="nofollow">cxf-codegen-plugin</a> for Maven. You can invoke Hyperjaxb3 from this plugin to turn some of the WSDL- or schema-derived classes JPA-conform.</p>
 
 <h3 id="Reference-singlepage-InvokingHyperjaxb3fromcxf-codegen-plugin">Invoking Hyperjaxb3 from cxf-codegen-plugin</h3>
 
@@ -1616,7 +1624,7 @@ hibernate.dialect=org.hibernate.dialect.HSQLDialect
 </plugin>
 ```
 
-<p>See <a href="/web/20150929032052/http://confluence.highsource.org/display/HJ3/Apache+CXF+Tutorial+-+Building+JAX-WS%2C+JAXB+and+JPA-based+web+service+with+Apache+CXF%2C+Spring+and+Hyperjaxb3">this tutorial</a> for an example.</p>
+See [[this tutorial|HyperJAXB3 Apache CXF Tutorial - Building JAX-WS, JAXB and JPA-based web service with Apache CXF, Spring and Hyperjaxb3]] for an example.
 
 <h1 id="Reference-singlepage-Addingvendor-specificannotations">Adding vendor-specific annotations</h1>
 
@@ -1624,7 +1632,7 @@ hibernate.dialect=org.hibernate.dialect.HSQLDialect
 
 > If you have a high-profile project which need vendor-specific extensions and ready to invest in development, you may [get in contact with me](https://web.archive.org/web/20150929032052/http://confluence.highsource.org/display/~lexi).
 
-<p>Having stated that, there is still a solution which allows you adding vendor-specific annotations to the generated classes. This solution is based on the <a href="/web/20150929032052/http://confluence.highsource.org/display/J2B/Annotate+Plugin">Annotate plugin</a> which I've developed in the frame of the <a href="/web/20150929032052/http://confluence.highsource.org/display/J2B/Home">JAXB2 Basics</a> project.</p>
+Having stated that, there is still a solution which allows you adding vendor-specific annotations to the generated classes. This solution is based on the [[Annotate Plugin|JAXB Annotate Home]] which I've developed in the frame of the [[JAXB2 Basics|JAXB2-Basic]] project.</p>
 
 <p>Here's a short overview of this solution:</p>
 
@@ -1653,7 +1661,7 @@ hibernate.dialect=org.hibernate.dialect.HSQLDialect
 public List<Foo> getFoos() {...}
 ```
 
-<p>The <code>@OneToMany</code> is a standard JPA annotation which is generated by Hyperjaxb3. However <code>@org.hibernate.annotations.Cascade</code> is Hibernate-specific annotation which is not handled by Hyperjaxb3. We'll need the <a href="/web/20150929032052/http://confluence.highsource.org/display/J2B/Annotate+Plugin">Annotate plugin</a> for this.</p>
+The `@OneToMany` is a standard JPA annotation which is generated by Hyperjaxb3. However `@org.hibernate.annotations.Cascade` is Hibernate-specific annotation which is not handled by Hyperjaxb3. We'll need the [[Annotate Plugin|JAXB Annotate Home]] for this.
 
 <h2 id="Reference-singlepage-Includingtheannotationlibrarytotheclasspath">Including the annotation library to the classpath</h2>
 
@@ -1700,15 +1708,15 @@ public List<Foo> getFoos() {...}
 
 ```xml
 <xs:schema
-    xmlns:xs="[http://www.w3.org/2001/XMLSchema"](https://web.archive.org/web/20150929032052mp_/http://www.w3.org/2001/XMLSchema)
-    xmlns:jaxb="[http://java.sun.com/xml/ns/jaxb"](https://web.archive.org/web/20150929032052mp_/http://java.sun.com/xml/ns/jaxb)
-    xmlns:xjc="[http://java.sun.com/xml/ns/jaxb/xjc"](https://web.archive.org/web/20150929032052mp_/http://java.sun.com/xml/ns/jaxb/xjc)
+    xmlns:xs="http://www.w3.org/2001/XMLSchema"
+    xmlns:jaxb="http://java.sun.com/xml/ns/jaxb"
+    xmlns:xjc="http://java.sun.com/xml/ns/jaxb/xjc"
  
-    xmlns:hj="[http://hyperjaxb3.jvnet.org/ejb/schemas/customizations"](https://web.archive.org/web/20150929032052mp_/http://hyperjaxb3.jvnet.org/ejb/schemas/customizations)
-    xmlns:orm="[http://java.sun.com/xml/ns/persistence/orm"](https://web.archive.org/web/20150929032052mp_/http://java.sun.com/xml/ns/persistence/orm)
+    xmlns:hj="http://hyperjaxb3.jvnet.org/ejb/schemas/customizations"
+    xmlns:orm="http://java.sun.com/xml/ns/persistence/orm"
  
-    xmlns:annox="[http://annox.dev.java.net"](https://web.archive.org/web/20150929032052mp_/http://annox.dev.java.net)
-    xmlns:ha="[http://annox.dev.java.net/org.hibernate.annotations"](https://web.archive.org/web/20150929032052mp_/http://annox.dev.java.net/org.hibernate.annotations)
+    xmlns:annox="http://annox.dev.java.net"
+    xmlns:ha="http://annox.dev.java.net/org.hibernate.annotations"
  
     jaxb:extensionBindingPrefixes="hj orm xjc annox"
     jaxb:version="2.1" ... >
@@ -1735,7 +1743,7 @@ public List<Foo> getFoos() {...}
 </xs:schema>
 ```
 
-> Please see the [Annotate plugin](https://github.com/highsource/jaxb-tools/wiki/JAXB-Annotate-Home) documentation and [Annox user guide](https://github.com/highsource/jaxb-tools/wiki/Annox-User-Guide) for more information on formulation your Java annotations in XML.
+> Please see the [[Annotate Plugin|JAXB Annotate Home]] documentation and [[Annox User Guide|Annox User Guide]] for more information on formulation your Java annotations in XML.
 
 > See the [cu-one](https://github.com/highsource/jaxb-tools/tree/master/hyperjaxb/ejb/tests/cu-one) test project for the working example.
 
