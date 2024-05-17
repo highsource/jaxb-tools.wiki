@@ -35,11 +35,11 @@ In order to achieve this goal, Hyperjaxb3 implements a plugin for [JAXB schema c
 
 <p>More specifically, to turn schema-derived classes into JPA entities, Hyperjaxb3 solves the following tasks:</p>
 
-* [[Generate the equals(...) and hashCode() methods|HyperJAXB3 Generating equals and hashCode methods]]
-* [[Applying workarounds for JAXB vs. JPA conflicts|HyperJAXB3 Applying workarounds for JAXB vs. JPA conflicts]]
-* [[Adding required properties|HyperJAXB3 Adding required properties]] (for instance, identifier or version properties)
-* [[Generating ORM metadata|HyperJAXB3 Generating ORM metadata]] in form of JPA annotations or XML mapping resources
-* [[Generate the persistence unit descriptor (META-INF/persistence.xml)|HyperJAXB3 Generating persistence unit descriptor]]
+* <a href="#generating-equals-and-hashcode-methods">Generate the `equals(...)` and `hashCode()` methods</a>
+* <a href="#applying-workaround-for-jaxb-vs-jpa-conflicts">Applying workarounds for JAXB vs. JPA conflicts</a>
+* <a href="#adding-required-properties">Adding required properties (for instance, identifier or version properties)</a>
+* <a href="#generating-orm-metadata">Generating ORM metadata in form of JPA annotations or XML mapping resources</a>
+* <a href="#generating-the-persistence-unit-descriptor">Generate the persistence unit descriptor (`META-INF/persistence.xml`)</a>
 
 <p>The following sections of this reference describe how Hyperjaxb3 solves each of these tasks in particular.</p>
 
@@ -53,7 +53,7 @@ In order to achieve this goal, Hyperjaxb3 implements a plugin for [JAXB schema c
 
 <h3 id="Reference-singlepage-JPAcompatibility">JPA compatibility</h3>
 
-<p>Hyperjaxb3 supports standard JPA. Both JPA 1 and <a href="/web/20150929032052/http://confluence.highsource.org/display/HJ3/JPA+2+Support">JPA 2</a> (since 0.5.6) are supported.</p>
+<p>Hyperjaxb3 supports standard JPA. Both JPA 1 and <a href="#jpa-2-support">JPA 2</a> (since 0.5.6) are supported.</p>
 
 <h3 id="Reference-singlepage-Databasecompatilibility">Database compatilibility</h3>
 
