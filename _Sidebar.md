@@ -56,7 +56,6 @@
   * [[JAXB User Guide|Annox JAXB User Guide]]
 * [[JAXB Annotate Plugin|JAXB Annotate Home]]
 * [[HyperJAXB3|HyperJAXB3 Home]]
-  * [[HyperJAXB3|HyperJAXB3 Home]]
   * [[Asked Questions|HyperJAXB3 Asked Questions]]
     * [[How to Add a Foreign Key Constraint|HyperJAXB3 How to Add a Foreign Key Constraint]]
   * [[Build System Support|HyperJAXB3 Build System Support]]
