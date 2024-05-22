@@ -3,8 +3,6 @@
 Hyperjaxb3 is an open source project which provides relational persistence for JAXB objects.
 
 # Documentation
-  * [[Asked Questions|HyperJAXB3 Asked Questions]]
-    * [[How to Add a Foreign Key Constraint|HyperJAXB3 How to Add a Foreign Key Constraint]]
   * [[Build System Support|HyperJAXB3 Build System Support]]
     * [[Ant|HyperJAXB3 Ant]]
     * [[Maven|HyperJAXB3 Maven]]
@@ -21,6 +19,7 @@ Hyperjaxb3 is an open source project which provides relational persistence for J
   * [[Development guide|HyperJAXB3 Development guide]]
   * [[Extension guide|HyperJAXB3 Extension guide]]
   * [[FAQ|HyperJAXB3 FAQ]]
+    * [[How to Add a Foreign Key Constraint|HyperJAXB3 How to Add a Foreign Key Constraint]]
   * [[IDE Support|HyperJAXB3 IDE Support]]
     * [[Eclipse|HyperJAXB3 Eclipse]]
     * [[IntelliJ IDEA|HyperJAXB3 IntelliJ IDEA]]
