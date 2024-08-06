@@ -33,7 +33,7 @@ Starting from v2 of jaxb-tools, the following breaking changes occurs :
 ```xml
 <groupId>org.jvnet.jaxb</groupId>
 <artifactId>jaxb-maven-plugin</artifactId>
-<version>2.0.9</version>
+<version>2.0.14</version>
 ```
 
 </td></tr>
@@ -50,7 +50,24 @@ Starting from v2 of jaxb-tools, the following breaking changes occurs :
 ```xml
 <groupId>org.jvnet.jaxb</groupId>
 <artifactId>jaxb2-basics</artifactId>
-<version>2.0.9</version>
+<version>2.0.14</version>
+```
+
+</td></tr>
+<tr><td>jaxb2-basics-runtime</td><td>
+
+```xml
+<groupId>org.jvnet.jaxb2_commons</groupId>
+<artifactId>jaxb2-basics-runtime</artifactId>
+<version>0.13.x</version>
+```
+
+</td><td>
+
+```xml
+<groupId>org.jvnet.jaxb</groupId>
+<artifactId>jaxb2-basics-runtime</artifactId>
+<version>2.0.14</version>
 ```
 
 </td></tr>
@@ -67,7 +84,7 @@ Starting from v2 of jaxb-tools, the following breaking changes occurs :
 ```xml
 <groupId>org.jvnet.jaxb</groupId>
 <artifactId>annox</artifactId>
-<version>2.0.9</version>
+<version>2.0.14</version>
 ```
 
 </td></tr>
@@ -84,7 +101,7 @@ Starting from v2 of jaxb-tools, the following breaking changes occurs :
 ```xml
 <groupId>org.jvnet.jaxb</groupId>
 <artifactId>jaxb-basics-annotate</artifactId>
-<version>2.0.9</version>
+<version>2.0.14</version>
 ```
 
 </td></tr>
@@ -101,7 +118,7 @@ Starting from v2 of jaxb-tools, the following breaking changes occurs :
 ```xml
 <groupId>org.jvnet.jaxb</groupId>
 <artifactId>hyperjaxb3-ejb-plugin</artifactId>
-<version>2.0.9</version>
+<version>2.0.14</version>
 ```
 
 </td></tr>
