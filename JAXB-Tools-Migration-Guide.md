@@ -16,6 +16,7 @@ Starting from v2 of jaxb-tools, the following breaking changes occurs :
 * JDK8 Baseline : minimal support of jdk is JDK8; code is tested against JDK8 / JDK11 / JDK17
 * Drop of v2.0 / v2.1 / v2.2 plugins : older version of JAXB (prior to 2.3) are no longer supported
 * Artifact renaming / package changes : in order to provide a full set of tools, group and artifacts have been reorganized.
+* v2.0.15 of `org.jvnet.jaxb:jaxb2-basics-runtime` is fully backward compatible with previous code generated with `org.jvnet.jaxb2_commons:jaxb2-basics-runtime` v0.11.x and newer (1.11.1 included) : you should have an empty `org.jvnet.jaxb2_commons:jaxb2-basics-runtime:2.0.12` included in your project (by transitive dependency from `org.jvnet.jaxb:jaxb2-basics-runtime`), which should not be overriden
 
 <table>
 <thead><tr><td>Artifact</td><td>Older coordinates</td><td>New coordinates</td></tr></thead>
