@@ -68,4 +68,4 @@ This project is also *not* developed by or affiliated with Oracle or Sun. Even i
 
 **This plugin is in no way _official_ JAXB2 Maven plugin by Oracle.**
 
-This is a completely indepentent development. [I](https://github.com/highsource) am *not* an Oracle employee.
+This is a completely independent development. [I](https://github.com/highsource) am *not* an Oracle employee.
