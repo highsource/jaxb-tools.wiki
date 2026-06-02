@@ -6,6 +6,7 @@
 * `readOnly` - If `true`, the generated Java source files are set as read-only (XJC's `-readOnly` option). Default is `false`.
 * `packageLevelAnnotations` - If `false`, suppresses generation of package level annotations (`package-info.java`). Default is `true`. Since `0.9.0`.
 * `noFileHeader` - If `true`, suppresses generation of a file header with timestamp. Default is `false`. Since `0.9.0`.
+* `noFileHeaderDate` - If `true`, suppresses the timestamp from the generated header. Default is `false`.
 * `enableIntrospection` - If `true`, enables correct generation of Boolean getters/setters to enable Bean Introspection apis. Since `0.9.0`.
 * `removeOldOutput` - If `true`, the `generateDirectory` will be deleted before the XJC binding compiler recompiles the source files. Default is `false`.
 * `cleanPackageDirectories` - If `true` (default), package directories will be cleaned before the XJC binding compiler generates the source files.
