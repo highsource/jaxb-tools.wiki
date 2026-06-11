@@ -7,6 +7,7 @@
 * `packageLevelAnnotations` - If `false`, suppresses generation of package level annotations (`package-info.java`). Default is `true`. Since `0.9.0`.
 * `noFileHeader` - If `true`, suppresses generation of a file header with timestamp. Default is `false`. Since `0.9.0`.
 * `noFileHeaderDate` - If `true`, suppresses the timestamp from the generated header. Default is `false`. Since `4.0.15`
+* `removeCommentsFromEpisode` - If `true`, suppresses the comments in generated episode file. Default is `false`. Only applies to 2.x and since `2.0.16`
 * `enableIntrospection` - If `true`, enables correct generation of Boolean getters/setters to enable Bean Introspection apis. Since `0.9.0`.
 * `removeOldOutput` - If `true`, the `generateDirectory` will be deleted before the XJC binding compiler recompiles the source files. Default is `false`.
 * `cleanPackageDirectories` - If `true` (default), package directories will be cleaned before the XJC binding compiler generates the source files.
