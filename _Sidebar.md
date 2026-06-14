@@ -6,6 +6,7 @@
     * [[Basic Usage]]
     * [[Specifying What To Compile]]
     * [[Referencing Resources in Maven Artifacts]]
+    * [[Reproducible Builds using jaxb-maven-plugin]]
     * [[Using Catalogs]]
       * [[Catalogs in Strict Mode]]
     * [[Using Episodes]]
